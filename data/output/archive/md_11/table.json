@@ -1,0 +1,366 @@
+{
+  "current": [
+    {
+      "position": 1,
+      "team": "Dortmund",
+      "played": 10,
+      "won": 7,
+      "drawn": 3,
+      "lost": 0,
+      "goals_for": 17,
+      "goals_against": 7,
+      "goal_difference": 10,
+      "points": 24
+    },
+    {
+      "position": 2,
+      "team": "Bayern Munich",
+      "played": 10,
+      "won": 6,
+      "drawn": 4,
+      "lost": 0,
+      "goals_for": 30,
+      "goals_against": 10,
+      "goal_difference": 20,
+      "points": 22
+    },
+    {
+      "position": 3,
+      "team": "Freiburg",
+      "played": 10,
+      "won": 7,
+      "drawn": 1,
+      "lost": 2,
+      "goals_for": 21,
+      "goals_against": 10,
+      "goal_difference": 11,
+      "points": 22
+    },
+    {
+      "position": 4,
+      "team": "RB Leipzig",
+      "played": 10,
+      "won": 7,
+      "drawn": 0,
+      "lost": 3,
+      "goals_for": 32,
+      "goals_against": 14,
+      "goal_difference": 18,
+      "points": 21
+    },
+    {
+      "position": 5,
+      "team": "Leverkusen",
+      "played": 10,
+      "won": 6,
+      "drawn": 1,
+      "lost": 3,
+      "goals_for": 24,
+      "goals_against": 17,
+      "goal_difference": 7,
+      "points": 19
+    },
+    {
+      "position": 6,
+      "team": "Werder Bremen",
+      "played": 10,
+      "won": 5,
+      "drawn": 3,
+      "lost": 2,
+      "goals_for": 21,
+      "goals_against": 15,
+      "goal_difference": 6,
+      "points": 18
+    },
+    {
+      "position": 7,
+      "team": "Ein Frankfurt",
+      "played": 10,
+      "won": 4,
+      "drawn": 3,
+      "lost": 3,
+      "goals_for": 16,
+      "goals_against": 20,
+      "goal_difference": -4,
+      "points": 15
+    },
+    {
+      "position": 8,
+      "team": "Stuttgart",
+      "played": 10,
+      "won": 4,
+      "drawn": 1,
+      "lost": 5,
+      "goals_for": 15,
+      "goals_against": 15,
+      "goal_difference": 0,
+      "points": 13
+    },
+    {
+      "position": 9,
+      "team": "Elversberg",
+      "played": 10,
+      "won": 4,
+      "drawn": 1,
+      "lost": 5,
+      "goals_for": 17,
+      "goals_against": 19,
+      "goal_difference": -2,
+      "points": 13
+    },
+    {
+      "position": 10,
+      "team": "Augsburg",
+      "played": 10,
+      "won": 3,
+      "drawn": 3,
+      "lost": 4,
+      "goals_for": 23,
+      "goals_against": 21,
+      "goal_difference": 2,
+      "points": 12
+    },
+    {
+      "position": 11,
+      "team": "Hoffenheim",
+      "played": 10,
+      "won": 4,
+      "drawn": 0,
+      "lost": 6,
+      "goals_for": 16,
+      "goals_against": 18,
+      "goal_difference": -2,
+      "points": 12
+    },
+    {
+      "position": 12,
+      "team": "Hamburg",
+      "played": 10,
+      "won": 4,
+      "drawn": 0,
+      "lost": 6,
+      "goals_for": 10,
+      "goals_against": 24,
+      "goal_difference": -14,
+      "points": 12
+    },
+    {
+      "position": 13,
+      "team": "Mainz",
+      "played": 10,
+      "won": 3,
+      "drawn": 1,
+      "lost": 6,
+      "goals_for": 19,
+      "goals_against": 22,
+      "goal_difference": -3,
+      "points": 10
+    },
+    {
+      "position": 14,
+      "team": "FC Koln",
+      "played": 10,
+      "won": 2,
+      "drawn": 4,
+      "lost": 4,
+      "goals_for": 11,
+      "goals_against": 15,
+      "goal_difference": -4,
+      "points": 10
+    },
+    {
+      "position": 15,
+      "team": "Paderborn",
+      "played": 10,
+      "won": 2,
+      "drawn": 4,
+      "lost": 4,
+      "goals_for": 8,
+      "goals_against": 15,
+      "goal_difference": -7,
+      "points": 10
+    },
+    {
+      "position": 16,
+      "team": "Schalke 04",
+      "played": 10,
+      "won": 1,
+      "drawn": 4,
+      "lost": 5,
+      "goals_for": 5,
+      "goals_against": 11,
+      "goal_difference": -6,
+      "points": 7
+    },
+    {
+      "position": 17,
+      "team": "Union Berlin",
+      "played": 10,
+      "won": 1,
+      "drawn": 4,
+      "lost": 5,
+      "goals_for": 8,
+      "goals_against": 26,
+      "goal_difference": -18,
+      "points": 7
+    },
+    {
+      "position": 18,
+      "team": "M'gladbach",
+      "played": 10,
+      "won": 1,
+      "drawn": 1,
+      "lost": 8,
+      "goals_for": 12,
+      "goals_against": 26,
+      "goal_difference": -14,
+      "points": 4
+    }
+  ],
+  "expected": [
+    {
+      "team": "Bayern Munich",
+      "expected_points": 79.2,
+      "expected_position": 1.21,
+      "points_p05": 70.0,
+      "points_p95": 88.0,
+      "expected_goal_difference": 68.4
+    },
+    {
+      "team": "Dortmund",
+      "expected_points": 69.6,
+      "expected_position": 2.59,
+      "points_p05": 59.0,
+      "points_p95": 80.0,
+      "expected_goal_difference": 29.5
+    },
+    {
+      "team": "RB Leipzig",
+      "expected_points": 64.9,
+      "expected_position": 3.4,
+      "points_p05": 53.0,
+      "points_p95": 76.0,
+      "expected_goal_difference": 36.0
+    },
+    {
+      "team": "Leverkusen",
+      "expected_points": 61.2,
+      "expected_position": 4.26,
+      "points_p05": 50.0,
+      "points_p95": 72.0,
+      "expected_goal_difference": 21.8
+    },
+    {
+      "team": "Freiburg",
+      "expected_points": 57.4,
+      "expected_position": 5.29,
+      "points_p05": 47.0,
+      "points_p95": 68.0,
+      "expected_goal_difference": 13.9
+    },
+    {
+      "team": "Stuttgart",
+      "expected_points": 52.8,
+      "expected_position": 6.69,
+      "points_p05": 42.0,
+      "points_p95": 64.0,
+      "expected_goal_difference": 10.6
+    },
+    {
+      "team": "Werder Bremen",
+      "expected_points": 49.2,
+      "expected_position": 7.98,
+      "points_p05": 39.0,
+      "points_p95": 60.0,
+      "expected_goal_difference": 1.5
+    },
+    {
+      "team": "Ein Frankfurt",
+      "expected_points": 46.8,
+      "expected_position": 9.04,
+      "points_p05": 36.0,
+      "points_p95": 58.0,
+      "expected_goal_difference": -8.0
+    },
+    {
+      "team": "Hoffenheim",
+      "expected_points": 44.1,
+      "expected_position": 10.07,
+      "points_p05": 33.0,
+      "points_p95": 55.0,
+      "expected_goal_difference": -5.7
+    },
+    {
+      "team": "Elversberg",
+      "expected_points": 42.9,
+      "expected_position": 10.61,
+      "points_p05": 31.0,
+      "points_p95": 55.0,
+      "expected_goal_difference": -8.8
+    },
+    {
+      "team": "Augsburg",
+      "expected_points": 42.8,
+      "expected_position": 10.55,
+      "points_p05": 32.0,
+      "points_p95": 54.0,
+      "expected_goal_difference": -3.2
+    },
+    {
+      "team": "Mainz",
+      "expected_points": 41.0,
+      "expected_position": 11.37,
+      "points_p05": 30.0,
+      "points_p95": 52.0,
+      "expected_goal_difference": -8.0
+    },
+    {
+      "team": "FC Koln",
+      "expected_points": 37.5,
+      "expected_position": 12.87,
+      "points_p05": 27.0,
+      "points_p95": 48.0,
+      "expected_goal_difference": -13.5
+    },
+    {
+      "team": "Hamburg",
+      "expected_points": 36.1,
+      "expected_position": 13.67,
+      "points_p05": 25.0,
+      "points_p95": 48.0,
+      "expected_goal_difference": -30.6
+    },
+    {
+      "team": "Paderborn",
+      "expected_points": 32.6,
+      "expected_position": 14.94,
+      "points_p05": 23.0,
+      "points_p95": 44.0,
+      "expected_goal_difference": -24.4
+    },
+    {
+      "team": "Union Berlin",
+      "expected_points": 31.4,
+      "expected_position": 15.44,
+      "points_p05": 21.0,
+      "points_p95": 42.0,
+      "expected_goal_difference": -32.9
+    },
+    {
+      "team": "Schalke 04",
+      "expected_points": 31.1,
+      "expected_position": 15.36,
+      "points_p05": 21.0,
+      "points_p95": 42.0,
+      "expected_goal_difference": -19.6
+    },
+    {
+      "team": "M'gladbach",
+      "expected_points": 30.4,
+      "expected_position": 15.68,
+      "points_p05": 20.0,
+      "points_p95": 41.0,
+      "expected_goal_difference": -27.1
+    }
+  ]
+}
