@@ -58,5 +58,10 @@
     "matchday": 12,
     "as_of": "2026-12-03",
     "path": "archive/md_12/"
+  },
+  {
+    "matchday": 13,
+    "as_of": "2026-12-10",
+    "path": "archive/md_13/"
   }
 ]
