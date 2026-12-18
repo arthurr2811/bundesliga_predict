@@ -1,0 +1,7292 @@
+[
+  {
+    "matchday": 1,
+    "date": "2026-08-28",
+    "home_team": "Bayern Munich",
+    "away_team": "Stuttgart",
+    "finished": true,
+    "home_goals": 5,
+    "away_goals": 1
+  },
+  {
+    "matchday": 1,
+    "date": "2026-08-29",
+    "home_team": "Dortmund",
+    "away_team": "Hamburg",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 0
+  },
+  {
+    "matchday": 1,
+    "date": "2026-08-29",
+    "home_team": "Elversberg",
+    "away_team": "Leverkusen",
+    "finished": true,
+    "home_goals": 3,
+    "away_goals": 2
+  },
+  {
+    "matchday": 1,
+    "date": "2026-08-29",
+    "home_team": "FC Koln",
+    "away_team": "Hoffenheim",
+    "finished": true,
+    "home_goals": 3,
+    "away_goals": 2
+  },
+  {
+    "matchday": 1,
+    "date": "2026-08-29",
+    "home_team": "Mainz",
+    "away_team": "Paderborn",
+    "finished": true,
+    "home_goals": 0,
+    "away_goals": 0
+  },
+  {
+    "matchday": 1,
+    "date": "2026-08-29",
+    "home_team": "RB Leipzig",
+    "away_team": "M'gladbach",
+    "finished": true,
+    "home_goals": 3,
+    "away_goals": 0
+  },
+  {
+    "matchday": 1,
+    "date": "2026-08-29",
+    "home_team": "Union Berlin",
+    "away_team": "Ein Frankfurt",
+    "finished": true,
+    "home_goals": 3,
+    "away_goals": 3
+  },
+  {
+    "matchday": 1,
+    "date": "2026-08-30",
+    "home_team": "Augsburg",
+    "away_team": "Schalke 04",
+    "finished": true,
+    "home_goals": 3,
+    "away_goals": 0
+  },
+  {
+    "matchday": 1,
+    "date": "2026-08-30",
+    "home_team": "Freiburg",
+    "away_team": "Werder Bremen",
+    "finished": true,
+    "home_goals": 4,
+    "away_goals": 1
+  },
+  {
+    "matchday": 2,
+    "date": "2026-09-04",
+    "home_team": "Stuttgart",
+    "away_team": "FC Koln",
+    "finished": true,
+    "home_goals": 4,
+    "away_goals": 1
+  },
+  {
+    "matchday": 2,
+    "date": "2026-09-05",
+    "home_team": "Hoffenheim",
+    "away_team": "Dortmund",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 3
+  },
+  {
+    "matchday": 2,
+    "date": "2026-09-05",
+    "home_team": "Leverkusen",
+    "away_team": "Union Berlin",
+    "finished": true,
+    "home_goals": 4,
+    "away_goals": 0
+  },
+  {
+    "matchday": 2,
+    "date": "2026-09-05",
+    "home_team": "M'gladbach",
+    "away_team": "Elversberg",
+    "finished": true,
+    "home_goals": 3,
+    "away_goals": 4
+  },
+  {
+    "matchday": 2,
+    "date": "2026-09-05",
+    "home_team": "Paderborn",
+    "away_team": "Freiburg",
+    "finished": true,
+    "home_goals": 0,
+    "away_goals": 1
+  },
+  {
+    "matchday": 2,
+    "date": "2026-09-05",
+    "home_team": "Schalke 04",
+    "away_team": "Bayern Munich",
+    "finished": true,
+    "home_goals": 0,
+    "away_goals": 0
+  },
+  {
+    "matchday": 2,
+    "date": "2026-09-05",
+    "home_team": "Werder Bremen",
+    "away_team": "RB Leipzig",
+    "finished": true,
+    "home_goals": 3,
+    "away_goals": 1
+  },
+  {
+    "matchday": 2,
+    "date": "2026-09-06",
+    "home_team": "Ein Frankfurt",
+    "away_team": "Augsburg",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 4
+  },
+  {
+    "matchday": 2,
+    "date": "2026-09-06",
+    "home_team": "Hamburg",
+    "away_team": "Mainz",
+    "finished": true,
+    "home_goals": 0,
+    "away_goals": 5
+  },
+  {
+    "matchday": 3,
+    "date": "2026-09-11",
+    "home_team": "Union Berlin",
+    "away_team": "Schalke 04",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 3
+  },
+  {
+    "matchday": 3,
+    "date": "2026-09-12",
+    "home_team": "Augsburg",
+    "away_team": "Leverkusen",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 2
+  },
+  {
+    "matchday": 3,
+    "date": "2026-09-12",
+    "home_team": "Dortmund",
+    "away_team": "Paderborn",
+    "finished": true,
+    "home_goals": 3,
+    "away_goals": 0
+  },
+  {
+    "matchday": 3,
+    "date": "2026-09-12",
+    "home_team": "FC Koln",
+    "away_team": "Werder Bremen",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 1
+  },
+  {
+    "matchday": 3,
+    "date": "2026-09-12",
+    "home_team": "Freiburg",
+    "away_team": "M'gladbach",
+    "finished": true,
+    "home_goals": 5,
+    "away_goals": 0
+  },
+  {
+    "matchday": 3,
+    "date": "2026-09-12",
+    "home_team": "Hoffenheim",
+    "away_team": "Stuttgart",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 1
+  },
+  {
+    "matchday": 3,
+    "date": "2026-09-12",
+    "home_team": "Mainz",
+    "away_team": "Ein Frankfurt",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 3
+  },
+  {
+    "matchday": 3,
+    "date": "2026-09-13",
+    "home_team": "Elversberg",
+    "away_team": "Bayern Munich",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 2
+  },
+  {
+    "matchday": 3,
+    "date": "2026-09-13",
+    "home_team": "RB Leipzig",
+    "away_team": "Hamburg",
+    "finished": true,
+    "home_goals": 5,
+    "away_goals": 0
+  },
+  {
+    "matchday": 4,
+    "date": "2026-09-18",
+    "home_team": "Bayern Munich",
+    "away_team": "Union Berlin",
+    "finished": true,
+    "home_goals": 7,
+    "away_goals": 0
+  },
+  {
+    "matchday": 4,
+    "date": "2026-09-19",
+    "home_team": "Ein Frankfurt",
+    "away_team": "Freiburg",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 2
+  },
+  {
+    "matchday": 4,
+    "date": "2026-09-19",
+    "home_team": "Hamburg",
+    "away_team": "FC Koln",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 1
+  },
+  {
+    "matchday": 4,
+    "date": "2026-09-19",
+    "home_team": "M'gladbach",
+    "away_team": "Mainz",
+    "finished": true,
+    "home_goals": 3,
+    "away_goals": 4
+  },
+  {
+    "matchday": 4,
+    "date": "2026-09-19",
+    "home_team": "Stuttgart",
+    "away_team": "Dortmund",
+    "finished": true,
+    "home_goals": 0,
+    "away_goals": 1
+  },
+  {
+    "matchday": 4,
+    "date": "2026-09-19",
+    "home_team": "Werder Bremen",
+    "away_team": "Augsburg",
+    "finished": true,
+    "home_goals": 3,
+    "away_goals": 2
+  },
+  {
+    "matchday": 4,
+    "date": "2026-09-20",
+    "home_team": "Leverkusen",
+    "away_team": "RB Leipzig",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 0
+  },
+  {
+    "matchday": 4,
+    "date": "2026-09-20",
+    "home_team": "Paderborn",
+    "away_team": "Hoffenheim",
+    "finished": true,
+    "home_goals": 3,
+    "away_goals": 1
+  },
+  {
+    "matchday": 4,
+    "date": "2026-09-20",
+    "home_team": "Schalke 04",
+    "away_team": "Elversberg",
+    "finished": true,
+    "home_goals": 0,
+    "away_goals": 0
+  },
+  {
+    "matchday": 5,
+    "date": "2026-10-09",
+    "home_team": "Dortmund",
+    "away_team": "Werder Bremen",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 2
+  },
+  {
+    "matchday": 5,
+    "date": "2026-10-10",
+    "home_team": "Augsburg",
+    "away_team": "Bayern Munich",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 2
+  },
+  {
+    "matchday": 5,
+    "date": "2026-10-10",
+    "home_team": "Hoffenheim",
+    "away_team": "Hamburg",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 3
+  },
+  {
+    "matchday": 5,
+    "date": "2026-10-10",
+    "home_team": "Mainz",
+    "away_team": "Leverkusen",
+    "finished": true,
+    "home_goals": 3,
+    "away_goals": 4
+  },
+  {
+    "matchday": 5,
+    "date": "2026-10-10",
+    "home_team": "Paderborn",
+    "away_team": "Stuttgart",
+    "finished": true,
+    "home_goals": 0,
+    "away_goals": 2
+  },
+  {
+    "matchday": 5,
+    "date": "2026-10-10",
+    "home_team": "RB Leipzig",
+    "away_team": "Ein Frankfurt",
+    "finished": true,
+    "home_goals": 6,
+    "away_goals": 0
+  },
+  {
+    "matchday": 5,
+    "date": "2026-10-10",
+    "home_team": "Union Berlin",
+    "away_team": "Elversberg",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 0
+  },
+  {
+    "matchday": 5,
+    "date": "2026-10-11",
+    "home_team": "FC Koln",
+    "away_team": "M'gladbach",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 1
+  },
+  {
+    "matchday": 5,
+    "date": "2026-10-11",
+    "home_team": "Freiburg",
+    "away_team": "Schalke 04",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 1
+  },
+  {
+    "matchday": 6,
+    "date": "2026-10-16",
+    "home_team": "Ein Frankfurt",
+    "away_team": "FC Koln",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 0
+  },
+  {
+    "matchday": 6,
+    "date": "2026-10-17",
+    "home_team": "Bayern Munich",
+    "away_team": "RB Leipzig",
+    "finished": true,
+    "home_goals": 6,
+    "away_goals": 1
+  },
+  {
+    "matchday": 6,
+    "date": "2026-10-17",
+    "home_team": "Elversberg",
+    "away_team": "Augsburg",
+    "finished": true,
+    "home_goals": 4,
+    "away_goals": 3
+  },
+  {
+    "matchday": 6,
+    "date": "2026-10-17",
+    "home_team": "Hamburg",
+    "away_team": "Stuttgart",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 0
+  },
+  {
+    "matchday": 6,
+    "date": "2026-10-17",
+    "home_team": "Schalke 04",
+    "away_team": "Mainz",
+    "finished": true,
+    "home_goals": 0,
+    "away_goals": 1
+  },
+  {
+    "matchday": 6,
+    "date": "2026-10-17",
+    "home_team": "Union Berlin",
+    "away_team": "Dortmund",
+    "finished": true,
+    "home_goals": 0,
+    "away_goals": 0
+  },
+  {
+    "matchday": 6,
+    "date": "2026-10-17",
+    "home_team": "Werder Bremen",
+    "away_team": "Paderborn",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 2
+  },
+  {
+    "matchday": 6,
+    "date": "2026-10-18",
+    "home_team": "Leverkusen",
+    "away_team": "Freiburg",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 1
+  },
+  {
+    "matchday": 6,
+    "date": "2026-10-18",
+    "home_team": "M'gladbach",
+    "away_team": "Hoffenheim",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 2
+  },
+  {
+    "matchday": 7,
+    "date": "2026-10-23",
+    "home_team": "Stuttgart",
+    "away_team": "M'gladbach",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 3
+  },
+  {
+    "matchday": 7,
+    "date": "2026-10-24",
+    "home_team": "Augsburg",
+    "away_team": "Union Berlin",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 1
+  },
+  {
+    "matchday": 7,
+    "date": "2026-10-24",
+    "home_team": "Dortmund",
+    "away_team": "Ein Frankfurt",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 0
+  },
+  {
+    "matchday": 7,
+    "date": "2026-10-24",
+    "home_team": "FC Koln",
+    "away_team": "Schalke 04",
+    "finished": true,
+    "home_goals": 0,
+    "away_goals": 0
+  },
+  {
+    "matchday": 7,
+    "date": "2026-10-24",
+    "home_team": "Mainz",
+    "away_team": "Werder Bremen",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 3
+  },
+  {
+    "matchday": 7,
+    "date": "2026-10-24",
+    "home_team": "Paderborn",
+    "away_team": "Hamburg",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 0
+  },
+  {
+    "matchday": 7,
+    "date": "2026-10-24",
+    "home_team": "RB Leipzig",
+    "away_team": "Elversberg",
+    "finished": true,
+    "home_goals": 4,
+    "away_goals": 0
+  },
+  {
+    "matchday": 7,
+    "date": "2026-10-25",
+    "home_team": "Freiburg",
+    "away_team": "Bayern Munich",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 3
+  },
+  {
+    "matchday": 7,
+    "date": "2026-10-25",
+    "home_team": "Hoffenheim",
+    "away_team": "Leverkusen",
+    "finished": true,
+    "home_goals": 3,
+    "away_goals": 0
+  },
+  {
+    "matchday": 8,
+    "date": "2026-10-30",
+    "home_team": "Elversberg",
+    "away_team": "Mainz",
+    "finished": true,
+    "home_goals": 4,
+    "away_goals": 1
+  },
+  {
+    "matchday": 8,
+    "date": "2026-10-31",
+    "home_team": "Augsburg",
+    "away_team": "Freiburg",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 2
+  },
+  {
+    "matchday": 8,
+    "date": "2026-10-31",
+    "home_team": "Bayern Munich",
+    "away_team": "Dortmund",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 2
+  },
+  {
+    "matchday": 8,
+    "date": "2026-10-31",
+    "home_team": "Leverkusen",
+    "away_team": "Stuttgart",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 4
+  },
+  {
+    "matchday": 8,
+    "date": "2026-10-31",
+    "home_team": "M'gladbach",
+    "away_team": "Paderborn",
+    "finished": true,
+    "home_goals": 0,
+    "away_goals": 0
+  },
+  {
+    "matchday": 8,
+    "date": "2026-10-31",
+    "home_team": "Schalke 04",
+    "away_team": "RB Leipzig",
+    "finished": true,
+    "home_goals": 0,
+    "away_goals": 2
+  },
+  {
+    "matchday": 8,
+    "date": "2026-10-31",
+    "home_team": "Werder Bremen",
+    "away_team": "Hoffenheim",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 0
+  },
+  {
+    "matchday": 8,
+    "date": "2026-11-01",
+    "home_team": "Ein Frankfurt",
+    "away_team": "Hamburg",
+    "finished": true,
+    "home_goals": 3,
+    "away_goals": 1
+  },
+  {
+    "matchday": 8,
+    "date": "2026-11-01",
+    "home_team": "Union Berlin",
+    "away_team": "FC Koln",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 1
+  },
+  {
+    "matchday": 9,
+    "date": "2026-11-06",
+    "home_team": "Hamburg",
+    "away_team": "M'gladbach",
+    "finished": true,
+    "home_goals": 3,
+    "away_goals": 1
+  },
+  {
+    "matchday": 9,
+    "date": "2026-11-07",
+    "home_team": "Dortmund",
+    "away_team": "Elversberg",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 1
+  },
+  {
+    "matchday": 9,
+    "date": "2026-11-07",
+    "home_team": "Mainz",
+    "away_team": "Bayern Munich",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 2
+  },
+  {
+    "matchday": 9,
+    "date": "2026-11-07",
+    "home_team": "Paderborn",
+    "away_team": "Ein Frankfurt",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 2
+  },
+  {
+    "matchday": 9,
+    "date": "2026-11-07",
+    "home_team": "RB Leipzig",
+    "away_team": "Augsburg",
+    "finished": true,
+    "home_goals": 5,
+    "away_goals": 2
+  },
+  {
+    "matchday": 9,
+    "date": "2026-11-07",
+    "home_team": "Stuttgart",
+    "away_team": "Werder Bremen",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 0
+  },
+  {
+    "matchday": 9,
+    "date": "2026-11-08",
+    "home_team": "FC Koln",
+    "away_team": "Leverkusen",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 2
+  },
+  {
+    "matchday": 9,
+    "date": "2026-11-08",
+    "home_team": "Freiburg",
+    "away_team": "Union Berlin",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 0
+  },
+  {
+    "matchday": 9,
+    "date": "2026-11-08",
+    "home_team": "Hoffenheim",
+    "away_team": "Schalke 04",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 1
+  },
+  {
+    "matchday": 10,
+    "date": "2026-11-20",
+    "home_team": "Bayern Munich",
+    "away_team": "FC Koln",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 1
+  },
+  {
+    "matchday": 10,
+    "date": "2026-11-21",
+    "home_team": "Ein Frankfurt",
+    "away_team": "Hoffenheim",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 0
+  },
+  {
+    "matchday": 10,
+    "date": "2026-11-21",
+    "home_team": "Elversberg",
+    "away_team": "Freiburg",
+    "finished": true,
+    "home_goals": 0,
+    "away_goals": 1
+  },
+  {
+    "matchday": 10,
+    "date": "2026-11-21",
+    "home_team": "Leverkusen",
+    "away_team": "Paderborn",
+    "finished": true,
+    "home_goals": 4,
+    "away_goals": 0
+  },
+  {
+    "matchday": 10,
+    "date": "2026-11-21",
+    "home_team": "M'gladbach",
+    "away_team": "Dortmund",
+    "finished": true,
+    "home_goals": 0,
+    "away_goals": 1
+  },
+  {
+    "matchday": 10,
+    "date": "2026-11-21",
+    "home_team": "Schalke 04",
+    "away_team": "Stuttgart",
+    "finished": true,
+    "home_goals": 0,
+    "away_goals": 0
+  },
+  {
+    "matchday": 10,
+    "date": "2026-11-21",
+    "home_team": "Union Berlin",
+    "away_team": "RB Leipzig",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 5
+  },
+  {
+    "matchday": 10,
+    "date": "2026-11-22",
+    "home_team": "Augsburg",
+    "away_team": "Mainz",
+    "finished": true,
+    "home_goals": 3,
+    "away_goals": 1
+  },
+  {
+    "matchday": 10,
+    "date": "2026-11-22",
+    "home_team": "Werder Bremen",
+    "away_team": "Hamburg",
+    "finished": true,
+    "home_goals": 4,
+    "away_goals": 0
+  },
+  {
+    "matchday": 11,
+    "date": "2026-11-27",
+    "home_team": "Werder Bremen",
+    "away_team": "M'gladbach",
+    "finished": true,
+    "home_goals": 3,
+    "away_goals": 3
+  },
+  {
+    "matchday": 11,
+    "date": "2026-11-28",
+    "home_team": "FC Koln",
+    "away_team": "Elversberg",
+    "finished": true,
+    "home_goals": 5,
+    "away_goals": 0
+  },
+  {
+    "matchday": 11,
+    "date": "2026-11-28",
+    "home_team": "Hamburg",
+    "away_team": "Bayern Munich",
+    "finished": true,
+    "home_goals": 0,
+    "away_goals": 0
+  },
+  {
+    "matchday": 11,
+    "date": "2026-11-28",
+    "home_team": "Mainz",
+    "away_team": "Union Berlin",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 1
+  },
+  {
+    "matchday": 11,
+    "date": "2026-11-28",
+    "home_team": "Paderborn",
+    "away_team": "Schalke 04",
+    "finished": true,
+    "home_goals": 8,
+    "away_goals": 1
+  },
+  {
+    "matchday": 11,
+    "date": "2026-11-28",
+    "home_team": "Stuttgart",
+    "away_team": "Ein Frankfurt",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 2
+  },
+  {
+    "matchday": 11,
+    "date": "2026-11-29",
+    "home_team": "Dortmund",
+    "away_team": "Leverkusen",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 2
+  },
+  {
+    "matchday": 11,
+    "date": "2026-11-29",
+    "home_team": "Freiburg",
+    "away_team": "RB Leipzig",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 2
+  },
+  {
+    "matchday": 11,
+    "date": "2026-11-29",
+    "home_team": "Hoffenheim",
+    "away_team": "Augsburg",
+    "finished": true,
+    "home_goals": 0,
+    "away_goals": 4
+  },
+  {
+    "matchday": 12,
+    "date": "2026-12-04",
+    "home_team": "Bayern Munich",
+    "away_team": "Paderborn",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 0
+  },
+  {
+    "matchday": 12,
+    "date": "2026-12-05",
+    "home_team": "Augsburg",
+    "away_team": "FC Koln",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 0
+  },
+  {
+    "matchday": 12,
+    "date": "2026-12-05",
+    "home_team": "Ein Frankfurt",
+    "away_team": "Werder Bremen",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 1
+  },
+  {
+    "matchday": 12,
+    "date": "2026-12-05",
+    "home_team": "Freiburg",
+    "away_team": "Hoffenheim",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 1
+  },
+  {
+    "matchday": 12,
+    "date": "2026-12-05",
+    "home_team": "Leverkusen",
+    "away_team": "M'gladbach",
+    "finished": true,
+    "home_goals": 3,
+    "away_goals": 1
+  },
+  {
+    "matchday": 12,
+    "date": "2026-12-05",
+    "home_team": "RB Leipzig",
+    "away_team": "Mainz",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 3
+  },
+  {
+    "matchday": 12,
+    "date": "2026-12-05",
+    "home_team": "Union Berlin",
+    "away_team": "Hamburg",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 2
+  },
+  {
+    "matchday": 12,
+    "date": "2026-12-06",
+    "home_team": "Elversberg",
+    "away_team": "Stuttgart",
+    "finished": true,
+    "home_goals": 5,
+    "away_goals": 2
+  },
+  {
+    "matchday": 12,
+    "date": "2026-12-06",
+    "home_team": "Schalke 04",
+    "away_team": "Dortmund",
+    "finished": true,
+    "home_goals": 0,
+    "away_goals": 1
+  },
+  {
+    "matchday": 13,
+    "date": "2026-12-11",
+    "home_team": "Hamburg",
+    "away_team": "Schalke 04",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 3
+  },
+  {
+    "matchday": 13,
+    "date": "2026-12-12",
+    "home_team": "Dortmund",
+    "away_team": "Augsburg",
+    "finished": true,
+    "home_goals": 4,
+    "away_goals": 2
+  },
+  {
+    "matchday": 13,
+    "date": "2026-12-12",
+    "home_team": "FC Koln",
+    "away_team": "RB Leipzig",
+    "finished": true,
+    "home_goals": 4,
+    "away_goals": 1
+  },
+  {
+    "matchday": 13,
+    "date": "2026-12-12",
+    "home_team": "M'gladbach",
+    "away_team": "Ein Frankfurt",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 2
+  },
+  {
+    "matchday": 13,
+    "date": "2026-12-12",
+    "home_team": "Paderborn",
+    "away_team": "Elversberg",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 4
+  },
+  {
+    "matchday": 13,
+    "date": "2026-12-12",
+    "home_team": "Stuttgart",
+    "away_team": "Union Berlin",
+    "finished": true,
+    "home_goals": 2,
+    "away_goals": 1
+  },
+  {
+    "matchday": 13,
+    "date": "2026-12-13",
+    "home_team": "Hoffenheim",
+    "away_team": "Bayern Munich",
+    "finished": true,
+    "home_goals": 3,
+    "away_goals": 1
+  },
+  {
+    "matchday": 13,
+    "date": "2026-12-13",
+    "home_team": "Mainz",
+    "away_team": "Freiburg",
+    "finished": true,
+    "home_goals": 1,
+    "away_goals": 4
+  },
+  {
+    "matchday": 13,
+    "date": "2026-12-13",
+    "home_team": "Werder Bremen",
+    "away_team": "Leverkusen",
+    "finished": true,
+    "home_goals": 0,
+    "away_goals": 3
+  },
+  {
+    "matchday": 14,
+    "date": "2026-12-18",
+    "home_team": "Bayern Munich",
+    "away_team": "Werder Bremen",
+    "finished": false,
+    "p_home": 0.8291,
+    "p_draw": 0.1086,
+    "p_away": 0.0622,
+    "expected_home_goals": 3.37,
+    "expected_away_goals": 0.92,
+    "likely_score": [
+      3,
+      0
+    ],
+    "likely_scores": [
+      [
+        3,
+        0,
+        0.0873
+      ],
+      [
+        3,
+        1,
+        0.0805
+      ],
+      [
+        2,
+        0,
+        0.0777
+      ]
+    ]
+  },
+  {
+    "matchday": 14,
+    "date": "2026-12-19",
+    "home_team": "Augsburg",
+    "away_team": "Paderborn",
+    "finished": false,
+    "p_home": 0.531,
+    "p_draw": 0.2361,
+    "p_away": 0.2329,
+    "expected_home_goals": 1.9,
+    "expected_away_goals": 1.2,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1089
+      ],
+      [
+        2,
+        1,
+        0.0976
+      ],
+      [
+        2,
+        0,
+        0.0812
+      ]
+    ]
+  },
+  {
+    "matchday": 14,
+    "date": "2026-12-19",
+    "home_team": "Elversberg",
+    "away_team": "Hamburg",
+    "finished": false,
+    "p_home": 0.5905,
+    "p_draw": 0.2086,
+    "p_away": 0.2009,
+    "expected_home_goals": 2.24,
+    "expected_away_goals": 1.26,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0954
+      ],
+      [
+        1,
+        1,
+        0.0904
+      ],
+      [
+        2,
+        0,
+        0.0757
+      ]
+    ]
+  },
+  {
+    "matchday": 14,
+    "date": "2026-12-19",
+    "home_team": "Leverkusen",
+    "away_team": "Ein Frankfurt",
+    "finished": false,
+    "p_home": 0.6558,
+    "p_draw": 0.1804,
+    "p_away": 0.1638,
+    "expected_home_goals": 2.61,
+    "expected_away_goals": 1.28,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0891
+      ],
+      [
+        3,
+        1,
+        0.0776
+      ],
+      [
+        1,
+        1,
+        0.0725
+      ]
+    ]
+  },
+  {
+    "matchday": 14,
+    "date": "2026-12-19",
+    "home_team": "Mainz",
+    "away_team": "FC Koln",
+    "finished": false,
+    "p_home": 0.4725,
+    "p_draw": 0.2478,
+    "p_away": 0.2797,
+    "expected_home_goals": 1.75,
+    "expected_away_goals": 1.3,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1144
+      ],
+      [
+        2,
+        1,
+        0.0942
+      ],
+      [
+        1,
+        0,
+        0.0758
+      ]
+    ]
+  },
+  {
+    "matchday": 14,
+    "date": "2026-12-19",
+    "home_team": "RB Leipzig",
+    "away_team": "Dortmund",
+    "finished": false,
+    "p_home": 0.3901,
+    "p_draw": 0.2476,
+    "p_away": 0.3623,
+    "expected_home_goals": 1.63,
+    "expected_away_goals": 1.56,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1112
+      ],
+      [
+        2,
+        1,
+        0.0852
+      ],
+      [
+        1,
+        2,
+        0.0818
+      ]
+    ]
+  },
+  {
+    "matchday": 14,
+    "date": "2026-12-20",
+    "home_team": "Freiburg",
+    "away_team": "Stuttgart",
+    "finished": false,
+    "p_home": 0.4609,
+    "p_draw": 0.2409,
+    "p_away": 0.2982,
+    "expected_home_goals": 1.81,
+    "expected_away_goals": 1.43,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1076
+      ],
+      [
+        2,
+        1,
+        0.0918
+      ],
+      [
+        1,
+        2,
+        0.0723
+      ]
+    ]
+  },
+  {
+    "matchday": 14,
+    "date": "2026-12-20",
+    "home_team": "Schalke 04",
+    "away_team": "M'gladbach",
+    "finished": false,
+    "p_home": 0.3478,
+    "p_draw": 0.2816,
+    "p_away": 0.3706,
+    "expected_home_goals": 1.26,
+    "expected_away_goals": 1.31,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1343
+      ],
+      [
+        0,
+        1,
+        0.0925
+      ],
+      [
+        1,
+        0,
+        0.0887
+      ]
+    ]
+  },
+  {
+    "matchday": 14,
+    "date": "2026-12-20",
+    "home_team": "Union Berlin",
+    "away_team": "Hoffenheim",
+    "finished": false,
+    "p_home": 0.3186,
+    "p_draw": 0.2541,
+    "p_away": 0.4274,
+    "expected_home_goals": 1.38,
+    "expected_away_goals": 1.63,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1175
+      ],
+      [
+        1,
+        2,
+        0.0903
+      ],
+      [
+        2,
+        1,
+        0.0766
+      ]
+    ]
+  },
+  {
+    "matchday": 15,
+    "date": "2027-01-08",
+    "home_team": "Dortmund",
+    "away_team": "Mainz",
+    "finished": false,
+    "p_home": 0.6647,
+    "p_draw": 0.1981,
+    "p_away": 0.1372,
+    "expected_home_goals": 2.24,
+    "expected_away_goals": 0.93,
+    "likely_score": [
+      2,
+      0
+    ],
+    "likely_scores": [
+      [
+        2,
+        0,
+        0.1055
+      ],
+      [
+        2,
+        1,
+        0.098
+      ],
+      [
+        1,
+        1,
+        0.093
+      ]
+    ]
+  },
+  {
+    "matchday": 15,
+    "date": "2027-01-09",
+    "home_team": "Ein Frankfurt",
+    "away_team": "Schalke 04",
+    "finished": false,
+    "p_home": 0.6333,
+    "p_draw": 0.2158,
+    "p_away": 0.1509,
+    "expected_home_goals": 2.05,
+    "expected_away_goals": 0.9,
+    "likely_score": [
+      2,
+      0
+    ],
+    "likely_scores": [
+      [
+        2,
+        0,
+        0.1094
+      ],
+      [
+        1,
+        1,
+        0.1026
+      ],
+      [
+        1,
+        0,
+        0.1006
+      ]
+    ]
+  },
+  {
+    "matchday": 15,
+    "date": "2027-01-09",
+    "home_team": "FC Koln",
+    "away_team": "Freiburg",
+    "finished": false,
+    "p_home": 0.3627,
+    "p_draw": 0.2642,
+    "p_away": 0.3731,
+    "expected_home_goals": 1.42,
+    "expected_away_goals": 1.44,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1243
+      ],
+      [
+        1,
+        2,
+        0.0844
+      ],
+      [
+        2,
+        1,
+        0.0831
+      ]
+    ]
+  },
+  {
+    "matchday": 15,
+    "date": "2027-01-09",
+    "home_team": "Hoffenheim",
+    "away_team": "Elversberg",
+    "finished": false,
+    "p_home": 0.5176,
+    "p_draw": 0.2079,
+    "p_away": 0.2745,
+    "expected_home_goals": 2.3,
+    "expected_away_goals": 1.67,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0834
+      ],
+      [
+        1,
+        1,
+        0.0769
+      ],
+      [
+        2,
+        2,
+        0.0695
+      ]
+    ]
+  },
+  {
+    "matchday": 15,
+    "date": "2027-01-09",
+    "home_team": "M'gladbach",
+    "away_team": "Bayern Munich",
+    "finished": false,
+    "p_home": 0.1179,
+    "p_draw": 0.1534,
+    "p_away": 0.7287,
+    "expected_home_goals": 1.15,
+    "expected_away_goals": 2.9,
+    "likely_score": [
+      1,
+      2
+    ],
+    "likely_scores": [
+      [
+        1,
+        2,
+        0.0842
+      ],
+      [
+        1,
+        3,
+        0.0815
+      ],
+      [
+        0,
+        2,
+        0.0733
+      ]
+    ]
+  },
+  {
+    "matchday": 15,
+    "date": "2027-01-09",
+    "home_team": "Paderborn",
+    "away_team": "RB Leipzig",
+    "finished": false,
+    "p_home": 0.277,
+    "p_draw": 0.2371,
+    "p_away": 0.4859,
+    "expected_home_goals": 1.38,
+    "expected_away_goals": 1.88,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1059
+      ],
+      [
+        1,
+        2,
+        0.0936
+      ],
+      [
+        2,
+        1,
+        0.0688
+      ]
+    ]
+  },
+  {
+    "matchday": 15,
+    "date": "2027-01-09",
+    "home_team": "Stuttgart",
+    "away_team": "Augsburg",
+    "finished": false,
+    "p_home": 0.5589,
+    "p_draw": 0.2117,
+    "p_away": 0.2295,
+    "expected_home_goals": 2.23,
+    "expected_away_goals": 1.39,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0925
+      ],
+      [
+        1,
+        1,
+        0.0882
+      ],
+      [
+        3,
+        1,
+        0.0687
+      ]
+    ]
+  },
+  {
+    "matchday": 15,
+    "date": "2027-01-10",
+    "home_team": "Hamburg",
+    "away_team": "Leverkusen",
+    "finished": false,
+    "p_home": 0.1967,
+    "p_draw": 0.2215,
+    "p_away": 0.5818,
+    "expected_home_goals": 1.13,
+    "expected_away_goals": 2.06,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1018
+      ],
+      [
+        1,
+        2,
+        0.0987
+      ],
+      [
+        0,
+        2,
+        0.0872
+      ]
+    ]
+  },
+  {
+    "matchday": 15,
+    "date": "2027-01-10",
+    "home_team": "Werder Bremen",
+    "away_team": "Union Berlin",
+    "finished": false,
+    "p_home": 0.5581,
+    "p_draw": 0.238,
+    "p_away": 0.2039,
+    "expected_home_goals": 1.87,
+    "expected_away_goals": 1.05,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1125
+      ],
+      [
+        2,
+        1,
+        0.099
+      ],
+      [
+        2,
+        0,
+        0.094
+      ]
+    ]
+  },
+  {
+    "matchday": 16,
+    "date": "2027-01-12",
+    "home_team": "Augsburg",
+    "away_team": "M'gladbach",
+    "finished": false,
+    "p_home": 0.5638,
+    "p_draw": 0.2143,
+    "p_away": 0.2219,
+    "expected_home_goals": 2.18,
+    "expected_away_goals": 1.33,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0945
+      ],
+      [
+        1,
+        1,
+        0.092
+      ],
+      [
+        2,
+        0,
+        0.0712
+      ]
+    ]
+  },
+  {
+    "matchday": 16,
+    "date": "2027-01-12",
+    "home_team": "FC Koln",
+    "away_team": "Dortmund",
+    "finished": false,
+    "p_home": 0.2472,
+    "p_draw": 0.2604,
+    "p_away": 0.4924,
+    "expected_home_goals": 1.1,
+    "expected_away_goals": 1.64,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.124
+      ],
+      [
+        0,
+        1,
+        0.0993
+      ],
+      [
+        1,
+        2,
+        0.0955
+      ]
+    ]
+  },
+  {
+    "matchday": 16,
+    "date": "2027-01-12",
+    "home_team": "Mainz",
+    "away_team": "Hoffenheim",
+    "finished": false,
+    "p_home": 0.4541,
+    "p_draw": 0.2347,
+    "p_away": 0.3112,
+    "expected_home_goals": 1.88,
+    "expected_away_goals": 1.53,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1011
+      ],
+      [
+        2,
+        1,
+        0.0893
+      ],
+      [
+        1,
+        2,
+        0.0728
+      ]
+    ]
+  },
+  {
+    "matchday": 16,
+    "date": "2027-01-12",
+    "home_team": "RB Leipzig",
+    "away_team": "Stuttgart",
+    "finished": false,
+    "p_home": 0.5448,
+    "p_draw": 0.2078,
+    "p_away": 0.2475,
+    "expected_home_goals": 2.3,
+    "expected_away_goals": 1.53,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0878
+      ],
+      [
+        1,
+        1,
+        0.0811
+      ],
+      [
+        3,
+        1,
+        0.0674
+      ]
+    ]
+  },
+  {
+    "matchday": 16,
+    "date": "2027-01-13",
+    "home_team": "Bayern Munich",
+    "away_team": "Leverkusen",
+    "finished": false,
+    "p_home": 0.6647,
+    "p_draw": 0.1739,
+    "p_away": 0.1614,
+    "expected_home_goals": 2.73,
+    "expected_away_goals": 1.33,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0856
+      ],
+      [
+        3,
+        1,
+        0.0778
+      ],
+      [
+        1,
+        1,
+        0.0667
+      ]
+    ]
+  },
+  {
+    "matchday": 16,
+    "date": "2027-01-13",
+    "home_team": "Elversberg",
+    "away_team": "Ein Frankfurt",
+    "finished": false,
+    "p_home": 0.462,
+    "p_draw": 0.212,
+    "p_away": 0.326,
+    "expected_home_goals": 2.2,
+    "expected_away_goals": 1.84,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0783
+      ],
+      [
+        1,
+        1,
+        0.0757
+      ],
+      [
+        2,
+        2,
+        0.0721
+      ]
+    ]
+  },
+  {
+    "matchday": 16,
+    "date": "2027-01-13",
+    "home_team": "Freiburg",
+    "away_team": "Hamburg",
+    "finished": false,
+    "p_home": 0.6378,
+    "p_draw": 0.2129,
+    "p_away": 0.1492,
+    "expected_home_goals": 2.08,
+    "expected_away_goals": 0.91,
+    "likely_score": [
+      2,
+      0
+    ],
+    "likely_scores": [
+      [
+        2,
+        0,
+        0.1085
+      ],
+      [
+        1,
+        1,
+        0.101
+      ],
+      [
+        2,
+        1,
+        0.099
+      ]
+    ]
+  },
+  {
+    "matchday": 16,
+    "date": "2027-01-13",
+    "home_team": "Union Berlin",
+    "away_team": "Paderborn",
+    "finished": false,
+    "p_home": 0.3743,
+    "p_draw": 0.2805,
+    "p_away": 0.3452,
+    "expected_home_goals": 1.32,
+    "expected_away_goals": 1.26,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1338
+      ],
+      [
+        1,
+        0,
+        0.092
+      ],
+      [
+        0,
+        1,
+        0.0873
+      ]
+    ]
+  },
+  {
+    "matchday": 16,
+    "date": "2027-01-14",
+    "home_team": "Schalke 04",
+    "away_team": "Werder Bremen",
+    "finished": false,
+    "p_home": 0.3034,
+    "p_draw": 0.2846,
+    "p_away": 0.412,
+    "expected_home_goals": 1.13,
+    "expected_away_goals": 1.36,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1355
+      ],
+      [
+        0,
+        1,
+        0.1048
+      ],
+      [
+        0,
+        0,
+        0.091
+      ]
+    ]
+  },
+  {
+    "matchday": 17,
+    "date": "2027-01-15",
+    "home_team": "Stuttgart",
+    "away_team": "Mainz",
+    "finished": false,
+    "p_home": 0.5688,
+    "p_draw": 0.2135,
+    "p_away": 0.2178,
+    "expected_home_goals": 2.19,
+    "expected_away_goals": 1.31,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0948
+      ],
+      [
+        1,
+        1,
+        0.0919
+      ],
+      [
+        2,
+        0,
+        0.0722
+      ]
+    ]
+  },
+  {
+    "matchday": 17,
+    "date": "2027-01-16",
+    "home_team": "Dortmund",
+    "away_team": "Freiburg",
+    "finished": false,
+    "p_home": 0.5764,
+    "p_draw": 0.2354,
+    "p_away": 0.1882,
+    "expected_home_goals": 1.89,
+    "expected_away_goals": 0.99,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1118
+      ],
+      [
+        2,
+        0,
+        0.1001
+      ],
+      [
+        1,
+        0,
+        0.0995
+      ]
+    ]
+  },
+  {
+    "matchday": 17,
+    "date": "2027-01-16",
+    "home_team": "Ein Frankfurt",
+    "away_team": "Bayern Munich",
+    "finished": false,
+    "p_home": 0.1751,
+    "p_draw": 0.1781,
+    "p_away": 0.6468,
+    "expected_home_goals": 1.39,
+    "expected_away_goals": 2.7,
+    "likely_score": [
+      1,
+      2
+    ],
+    "likely_scores": [
+      [
+        1,
+        2,
+        0.0848
+      ],
+      [
+        1,
+        3,
+        0.0762
+      ],
+      [
+        1,
+        1,
+        0.0668
+      ]
+    ]
+  },
+  {
+    "matchday": 17,
+    "date": "2027-01-16",
+    "home_team": "Hamburg",
+    "away_team": "Augsburg",
+    "finished": false,
+    "p_home": 0.334,
+    "p_draw": 0.2547,
+    "p_away": 0.4113,
+    "expected_home_goals": 1.42,
+    "expected_away_goals": 1.6,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1176
+      ],
+      [
+        1,
+        2,
+        0.0886
+      ],
+      [
+        2,
+        1,
+        0.0788
+      ]
+    ]
+  },
+  {
+    "matchday": 17,
+    "date": "2027-01-16",
+    "home_team": "Hoffenheim",
+    "away_team": "RB Leipzig",
+    "finished": false,
+    "p_home": 0.3529,
+    "p_draw": 0.2238,
+    "p_away": 0.4233,
+    "expected_home_goals": 1.79,
+    "expected_away_goals": 1.97,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0874
+      ],
+      [
+        1,
+        2,
+        0.0809
+      ],
+      [
+        2,
+        1,
+        0.0736
+      ]
+    ]
+  },
+  {
+    "matchday": 17,
+    "date": "2027-01-16",
+    "home_team": "M'gladbach",
+    "away_team": "Union Berlin",
+    "finished": false,
+    "p_home": 0.514,
+    "p_draw": 0.2449,
+    "p_away": 0.2411,
+    "expected_home_goals": 1.8,
+    "expected_away_goals": 1.17,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1147
+      ],
+      [
+        2,
+        1,
+        0.0972
+      ],
+      [
+        1,
+        0,
+        0.0853
+      ]
+    ]
+  },
+  {
+    "matchday": 17,
+    "date": "2027-01-16",
+    "home_team": "Paderborn",
+    "away_team": "FC Koln",
+    "finished": false,
+    "p_home": 0.406,
+    "p_draw": 0.2717,
+    "p_away": 0.3223,
+    "expected_home_goals": 1.45,
+    "expected_away_goals": 1.26,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1293
+      ],
+      [
+        1,
+        0,
+        0.0887
+      ],
+      [
+        2,
+        1,
+        0.0879
+      ]
+    ]
+  },
+  {
+    "matchday": 17,
+    "date": "2027-01-17",
+    "home_team": "Leverkusen",
+    "away_team": "Schalke 04",
+    "finished": false,
+    "p_home": 0.7653,
+    "p_draw": 0.1566,
+    "p_away": 0.0781,
+    "expected_home_goals": 2.53,
+    "expected_away_goals": 0.71,
+    "likely_score": [
+      2,
+      0
+    ],
+    "likely_scores": [
+      [
+        2,
+        0,
+        0.1257
+      ],
+      [
+        3,
+        0,
+        0.1061
+      ],
+      [
+        1,
+        0,
+        0.0948
+      ]
+    ]
+  },
+  {
+    "matchday": 17,
+    "date": "2027-01-17",
+    "home_team": "Werder Bremen",
+    "away_team": "Elversberg",
+    "finished": false,
+    "p_home": 0.468,
+    "p_draw": 0.2232,
+    "p_away": 0.3088,
+    "expected_home_goals": 2.04,
+    "expected_away_goals": 1.64,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0896
+      ],
+      [
+        2,
+        1,
+        0.086
+      ],
+      [
+        2,
+        2,
+        0.0706
+      ]
+    ]
+  },
+  {
+    "matchday": 18,
+    "date": "2027-01-22",
+    "home_team": "Werder Bremen",
+    "away_team": "Freiburg",
+    "finished": false,
+    "p_home": 0.3613,
+    "p_draw": 0.2569,
+    "p_away": 0.3818,
+    "expected_home_goals": 1.48,
+    "expected_away_goals": 1.52,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1189
+      ],
+      [
+        1,
+        2,
+        0.0853
+      ],
+      [
+        2,
+        1,
+        0.0827
+      ]
+    ]
+  },
+  {
+    "matchday": 18,
+    "date": "2027-01-23",
+    "home_team": "Hamburg",
+    "away_team": "Dortmund",
+    "finished": false,
+    "p_home": 0.1773,
+    "p_draw": 0.2401,
+    "p_away": 0.5826,
+    "expected_home_goals": 0.91,
+    "expected_away_goals": 1.83,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1145
+      ],
+      [
+        0,
+        1,
+        0.1117
+      ],
+      [
+        0,
+        2,
+        0.1081
+      ]
+    ]
+  },
+  {
+    "matchday": 18,
+    "date": "2027-01-23",
+    "home_team": "M'gladbach",
+    "away_team": "RB Leipzig",
+    "finished": false,
+    "p_home": 0.2667,
+    "p_draw": 0.2173,
+    "p_away": 0.516,
+    "expected_home_goals": 1.53,
+    "expected_away_goals": 2.16,
+    "likely_score": [
+      1,
+      2
+    ],
+    "likely_scores": [
+      [
+        1,
+        2,
+        0.0893
+      ],
+      [
+        1,
+        1,
+        0.088
+      ],
+      [
+        2,
+        2,
+        0.0681
+      ]
+    ]
+  },
+  {
+    "matchday": 18,
+    "date": "2027-01-23",
+    "home_team": "Paderborn",
+    "away_team": "Mainz",
+    "finished": false,
+    "p_home": 0.4015,
+    "p_draw": 0.2607,
+    "p_away": 0.3378,
+    "expected_home_goals": 1.53,
+    "expected_away_goals": 1.39,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.122
+      ],
+      [
+        2,
+        1,
+        0.0878
+      ],
+      [
+        1,
+        2,
+        0.0796
+      ]
+    ]
+  },
+  {
+    "matchday": 18,
+    "date": "2027-01-23",
+    "home_team": "Schalke 04",
+    "away_team": "Augsburg",
+    "finished": false,
+    "p_home": 0.2801,
+    "p_draw": 0.2697,
+    "p_away": 0.4501,
+    "expected_home_goals": 1.15,
+    "expected_away_goals": 1.52,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1286
+      ],
+      [
+        0,
+        1,
+        0.0975
+      ],
+      [
+        1,
+        2,
+        0.092
+      ]
+    ]
+  },
+  {
+    "matchday": 18,
+    "date": "2027-01-23",
+    "home_team": "Stuttgart",
+    "away_team": "Bayern Munich",
+    "finished": false,
+    "p_home": 0.2276,
+    "p_draw": 0.2012,
+    "p_away": 0.5713,
+    "expected_home_goals": 1.49,
+    "expected_away_goals": 2.39,
+    "likely_score": [
+      1,
+      2
+    ],
+    "likely_scores": [
+      [
+        1,
+        2,
+        0.0878
+      ],
+      [
+        1,
+        1,
+        0.0779
+      ],
+      [
+        1,
+        3,
+        0.0701
+      ]
+    ]
+  },
+  {
+    "matchday": 18,
+    "date": "2027-01-24",
+    "home_team": "Ein Frankfurt",
+    "away_team": "Union Berlin",
+    "finished": false,
+    "p_home": 0.6167,
+    "p_draw": 0.2094,
+    "p_away": 0.1739,
+    "expected_home_goals": 2.18,
+    "expected_away_goals": 1.09,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0984
+      ],
+      [
+        1,
+        1,
+        0.0957
+      ],
+      [
+        2,
+        0,
+        0.0903
+      ]
+    ]
+  },
+  {
+    "matchday": 18,
+    "date": "2027-01-24",
+    "home_team": "Hoffenheim",
+    "away_team": "FC Koln",
+    "finished": false,
+    "p_home": 0.4972,
+    "p_draw": 0.2382,
+    "p_away": 0.2647,
+    "expected_home_goals": 1.87,
+    "expected_away_goals": 1.32,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1078
+      ],
+      [
+        2,
+        1,
+        0.095
+      ],
+      [
+        2,
+        0,
+        0.0718
+      ]
+    ]
+  },
+  {
+    "matchday": 18,
+    "date": "2027-01-24",
+    "home_team": "Leverkusen",
+    "away_team": "Elversberg",
+    "finished": false,
+    "p_home": 0.6998,
+    "p_draw": 0.1587,
+    "p_away": 0.1415,
+    "expected_home_goals": 2.94,
+    "expected_away_goals": 1.33,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0804
+      ],
+      [
+        3,
+        1,
+        0.0788
+      ],
+      [
+        2,
+        0,
+        0.0605
+      ]
+    ]
+  },
+  {
+    "matchday": 19,
+    "date": "2027-01-30",
+    "home_team": "Augsburg",
+    "away_team": "Ein Frankfurt",
+    "finished": false,
+    "p_home": 0.4718,
+    "p_draw": 0.2243,
+    "p_away": 0.3039,
+    "expected_home_goals": 2.03,
+    "expected_away_goals": 1.61,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0912
+      ],
+      [
+        2,
+        1,
+        0.0871
+      ],
+      [
+        2,
+        2,
+        0.0701
+      ]
+    ]
+  },
+  {
+    "matchday": 19,
+    "date": "2027-01-30",
+    "home_team": "Bayern Munich",
+    "away_team": "Schalke 04",
+    "finished": false,
+    "p_home": 0.8828,
+    "p_draw": 0.0852,
+    "p_away": 0.032,
+    "expected_home_goals": 3.38,
+    "expected_away_goals": 0.6,
+    "likely_score": [
+      3,
+      0
+    ],
+    "likely_scores": [
+      [
+        3,
+        0,
+        0.1208
+      ],
+      [
+        2,
+        0,
+        0.1072
+      ],
+      [
+        4,
+        0,
+        0.1021
+      ]
+    ]
+  },
+  {
+    "matchday": 19,
+    "date": "2027-01-30",
+    "home_team": "Dortmund",
+    "away_team": "Hoffenheim",
+    "finished": false,
+    "p_home": 0.6556,
+    "p_draw": 0.198,
+    "p_away": 0.1464,
+    "expected_home_goals": 2.27,
+    "expected_away_goals": 0.99,
+    "likely_score": [
+      2,
+      0
+    ],
+    "likely_scores": [
+      [
+        2,
+        0,
+        0.0984
+      ],
+      [
+        2,
+        1,
+        0.0979
+      ],
+      [
+        1,
+        1,
+        0.0916
+      ]
+    ]
+  },
+  {
+    "matchday": 19,
+    "date": "2027-01-30",
+    "home_team": "Elversberg",
+    "away_team": "M'gladbach",
+    "finished": false,
+    "p_home": 0.5599,
+    "p_draw": 0.2035,
+    "p_away": 0.2367,
+    "expected_home_goals": 2.37,
+    "expected_away_goals": 1.52,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0874
+      ],
+      [
+        1,
+        1,
+        0.0785
+      ],
+      [
+        3,
+        1,
+        0.0689
+      ]
+    ]
+  },
+  {
+    "matchday": 19,
+    "date": "2027-01-30",
+    "home_team": "FC Koln",
+    "away_team": "Stuttgart",
+    "finished": false,
+    "p_home": 0.3634,
+    "p_draw": 0.2496,
+    "p_away": 0.387,
+    "expected_home_goals": 1.55,
+    "expected_away_goals": 1.6,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1129
+      ],
+      [
+        1,
+        2,
+        0.0851
+      ],
+      [
+        2,
+        1,
+        0.0822
+      ]
+    ]
+  },
+  {
+    "matchday": 19,
+    "date": "2027-01-30",
+    "home_team": "Freiburg",
+    "away_team": "Paderborn",
+    "finished": false,
+    "p_home": 0.5817,
+    "p_draw": 0.2326,
+    "p_away": 0.1857,
+    "expected_home_goals": 1.91,
+    "expected_away_goals": 1.0,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1103
+      ],
+      [
+        2,
+        0,
+        0.0998
+      ],
+      [
+        2,
+        1,
+        0.0994
+      ]
+    ]
+  },
+  {
+    "matchday": 19,
+    "date": "2027-01-30",
+    "home_team": "Mainz",
+    "away_team": "Hamburg",
+    "finished": false,
+    "p_home": 0.5691,
+    "p_draw": 0.2307,
+    "p_away": 0.2002,
+    "expected_home_goals": 1.95,
+    "expected_away_goals": 1.08,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.108
+      ],
+      [
+        2,
+        1,
+        0.0992
+      ],
+      [
+        2,
+        0,
+        0.0916
+      ]
+    ]
+  },
+  {
+    "matchday": 19,
+    "date": "2027-01-30",
+    "home_team": "RB Leipzig",
+    "away_team": "Werder Bremen",
+    "finished": false,
+    "p_home": 0.6477,
+    "p_draw": 0.1869,
+    "p_away": 0.1654,
+    "expected_home_goals": 2.5,
+    "expected_away_goals": 1.22,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0923
+      ],
+      [
+        1,
+        1,
+        0.0783
+      ],
+      [
+        3,
+        1,
+        0.077
+      ]
+    ]
+  },
+  {
+    "matchday": 19,
+    "date": "2027-01-30",
+    "home_team": "Union Berlin",
+    "away_team": "Leverkusen",
+    "finished": false,
+    "p_home": 0.1878,
+    "p_draw": 0.2188,
+    "p_away": 0.5934,
+    "expected_home_goals": 1.1,
+    "expected_away_goals": 2.08,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1009
+      ],
+      [
+        1,
+        2,
+        0.0989
+      ],
+      [
+        0,
+        2,
+        0.0898
+      ]
+    ]
+  },
+  {
+    "matchday": 20,
+    "date": "2027-02-06",
+    "home_team": "Bayern Munich",
+    "away_team": "Elversberg",
+    "finished": false,
+    "p_home": 0.8524,
+    "p_draw": 0.0897,
+    "p_away": 0.0579,
+    "expected_home_goals": 3.93,
+    "expected_away_goals": 1.12,
+    "likely_score": [
+      3,
+      1
+    ],
+    "likely_scores": [
+      [
+        3,
+        1,
+        0.0729
+      ],
+      [
+        4,
+        1,
+        0.0715
+      ],
+      [
+        3,
+        0,
+        0.0651
+      ]
+    ]
+  },
+  {
+    "matchday": 20,
+    "date": "2027-02-06",
+    "home_team": "Ein Frankfurt",
+    "away_team": "Mainz",
+    "finished": false,
+    "p_home": 0.503,
+    "p_draw": 0.2245,
+    "p_away": 0.2725,
+    "expected_home_goals": 2.05,
+    "expected_away_goals": 1.48,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0946
+      ],
+      [
+        2,
+        1,
+        0.0912
+      ],
+      [
+        2,
+        2,
+        0.0674
+      ]
+    ]
+  },
+  {
+    "matchday": 20,
+    "date": "2027-02-06",
+    "home_team": "Hamburg",
+    "away_team": "RB Leipzig",
+    "finished": false,
+    "p_home": 0.2274,
+    "p_draw": 0.2247,
+    "p_away": 0.548,
+    "expected_home_goals": 1.27,
+    "expected_away_goals": 2.04,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1004
+      ],
+      [
+        1,
+        2,
+        0.0966
+      ],
+      [
+        0,
+        2,
+        0.0763
+      ]
+    ]
+  },
+  {
+    "matchday": 20,
+    "date": "2027-02-06",
+    "home_team": "Leverkusen",
+    "away_team": "Augsburg",
+    "finished": false,
+    "p_home": 0.6594,
+    "p_draw": 0.1817,
+    "p_away": 0.1589,
+    "expected_home_goals": 2.57,
+    "expected_away_goals": 1.23,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0909
+      ],
+      [
+        3,
+        1,
+        0.0779
+      ],
+      [
+        1,
+        1,
+        0.0752
+      ]
+    ]
+  },
+  {
+    "matchday": 20,
+    "date": "2027-02-06",
+    "home_team": "M'gladbach",
+    "away_team": "Freiburg",
+    "finished": false,
+    "p_home": 0.3164,
+    "p_draw": 0.2486,
+    "p_away": 0.435,
+    "expected_home_goals": 1.42,
+    "expected_away_goals": 1.7,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1133
+      ],
+      [
+        1,
+        2,
+        0.0905
+      ],
+      [
+        2,
+        1,
+        0.0758
+      ]
+    ]
+  },
+  {
+    "matchday": 20,
+    "date": "2027-02-06",
+    "home_team": "Paderborn",
+    "away_team": "Dortmund",
+    "finished": false,
+    "p_home": 0.2162,
+    "p_draw": 0.2569,
+    "p_away": 0.527,
+    "expected_home_goals": 0.99,
+    "expected_away_goals": 1.68,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1225
+      ],
+      [
+        0,
+        1,
+        0.1089
+      ],
+      [
+        0,
+        2,
+        0.0974
+      ]
+    ]
+  },
+  {
+    "matchday": 20,
+    "date": "2027-02-06",
+    "home_team": "Schalke 04",
+    "away_team": "Union Berlin",
+    "finished": false,
+    "p_home": 0.3866,
+    "p_draw": 0.3019,
+    "p_away": 0.3115,
+    "expected_home_goals": 1.21,
+    "expected_away_goals": 1.06,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1409
+      ],
+      [
+        1,
+        0,
+        0.1172
+      ],
+      [
+        0,
+        0,
+        0.1122
+      ]
+    ]
+  },
+  {
+    "matchday": 20,
+    "date": "2027-02-06",
+    "home_team": "Stuttgart",
+    "away_team": "Hoffenheim",
+    "finished": false,
+    "p_home": 0.5553,
+    "p_draw": 0.2122,
+    "p_away": 0.2325,
+    "expected_home_goals": 2.22,
+    "expected_away_goals": 1.41,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0922
+      ],
+      [
+        1,
+        1,
+        0.0881
+      ],
+      [
+        3,
+        1,
+        0.0684
+      ]
+    ]
+  },
+  {
+    "matchday": 20,
+    "date": "2027-02-06",
+    "home_team": "Werder Bremen",
+    "away_team": "FC Koln",
+    "finished": false,
+    "p_home": 0.4512,
+    "p_draw": 0.2547,
+    "p_away": 0.2941,
+    "expected_home_goals": 1.66,
+    "expected_away_goals": 1.3,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1189
+      ],
+      [
+        2,
+        1,
+        0.0928
+      ],
+      [
+        1,
+        0,
+        0.079
+      ]
+    ]
+  },
+  {
+    "matchday": 21,
+    "date": "2027-02-13",
+    "home_team": "Augsburg",
+    "away_team": "Werder Bremen",
+    "finished": false,
+    "p_home": 0.5047,
+    "p_draw": 0.2313,
+    "p_away": 0.264,
+    "expected_home_goals": 1.96,
+    "expected_away_goals": 1.38,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1019
+      ],
+      [
+        2,
+        1,
+        0.094
+      ],
+      [
+        2,
+        0,
+        0.0682
+      ]
+    ]
+  },
+  {
+    "matchday": 21,
+    "date": "2027-02-13",
+    "home_team": "Dortmund",
+    "away_team": "Stuttgart",
+    "finished": false,
+    "p_home": 0.5875,
+    "p_draw": 0.2214,
+    "p_away": 0.1911,
+    "expected_home_goals": 2.05,
+    "expected_away_goals": 1.1,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1024
+      ],
+      [
+        2,
+        1,
+        0.099
+      ],
+      [
+        2,
+        0,
+        0.09
+      ]
+    ]
+  },
+  {
+    "matchday": 21,
+    "date": "2027-02-13",
+    "home_team": "Elversberg",
+    "away_team": "Schalke 04",
+    "finished": false,
+    "p_home": 0.6223,
+    "p_draw": 0.2121,
+    "p_away": 0.1656,
+    "expected_home_goals": 2.13,
+    "expected_away_goals": 1.02,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0992
+      ],
+      [
+        1,
+        1,
+        0.0989
+      ],
+      [
+        2,
+        0,
+        0.0973
+      ]
+    ]
+  },
+  {
+    "matchday": 21,
+    "date": "2027-02-13",
+    "home_team": "FC Koln",
+    "away_team": "Hamburg",
+    "finished": false,
+    "p_home": 0.5437,
+    "p_draw": 0.2467,
+    "p_away": 0.2095,
+    "expected_home_goals": 1.78,
+    "expected_away_goals": 1.02,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1174
+      ],
+      [
+        1,
+        0,
+        0.101
+      ],
+      [
+        2,
+        1,
+        0.0982
+      ]
+    ]
+  },
+  {
+    "matchday": 21,
+    "date": "2027-02-13",
+    "home_team": "Freiburg",
+    "away_team": "Ein Frankfurt",
+    "finished": false,
+    "p_home": 0.5322,
+    "p_draw": 0.2253,
+    "p_away": 0.2425,
+    "expected_home_goals": 2.04,
+    "expected_away_goals": 1.33,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.099
+      ],
+      [
+        2,
+        1,
+        0.0951
+      ],
+      [
+        2,
+        0,
+        0.0713
+      ]
+    ]
+  },
+  {
+    "matchday": 21,
+    "date": "2027-02-13",
+    "home_team": "Hoffenheim",
+    "away_team": "Paderborn",
+    "finished": false,
+    "p_home": 0.5353,
+    "p_draw": 0.2346,
+    "p_away": 0.23,
+    "expected_home_goals": 1.92,
+    "expected_away_goals": 1.2,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1081
+      ],
+      [
+        2,
+        1,
+        0.0977
+      ],
+      [
+        2,
+        0,
+        0.0814
+      ]
+    ]
+  },
+  {
+    "matchday": 21,
+    "date": "2027-02-13",
+    "home_team": "Mainz",
+    "away_team": "M'gladbach",
+    "finished": false,
+    "p_home": 0.5419,
+    "p_draw": 0.2239,
+    "p_away": 0.2342,
+    "expected_home_goals": 2.06,
+    "expected_away_goals": 1.31,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0988
+      ],
+      [
+        2,
+        1,
+        0.0957
+      ],
+      [
+        2,
+        0,
+        0.0733
+      ]
+    ]
+  },
+  {
+    "matchday": 21,
+    "date": "2027-02-13",
+    "home_team": "RB Leipzig",
+    "away_team": "Leverkusen",
+    "finished": false,
+    "p_home": 0.4404,
+    "p_draw": 0.2217,
+    "p_away": 0.3379,
+    "expected_home_goals": 2.03,
+    "expected_away_goals": 1.77,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0858
+      ],
+      [
+        2,
+        1,
+        0.0818
+      ],
+      [
+        2,
+        2,
+        0.0722
+      ]
+    ]
+  },
+  {
+    "matchday": 21,
+    "date": "2027-02-13",
+    "home_team": "Union Berlin",
+    "away_team": "Bayern Munich",
+    "finished": false,
+    "p_home": 0.0944,
+    "p_draw": 0.1502,
+    "p_away": 0.7554,
+    "expected_home_goals": 0.93,
+    "expected_away_goals": 2.78,
+    "likely_score": [
+      0,
+      2
+    ],
+    "likely_scores": [
+      [
+        0,
+        2,
+        0.0947
+      ],
+      [
+        1,
+        2,
+        0.0879
+      ],
+      [
+        0,
+        3,
+        0.0878
+      ]
+    ]
+  },
+  {
+    "matchday": 22,
+    "date": "2027-02-20",
+    "home_team": "Bayern Munich",
+    "away_team": "Augsburg",
+    "finished": false,
+    "p_home": 0.8175,
+    "p_draw": 0.1116,
+    "p_away": 0.071,
+    "expected_home_goals": 3.43,
+    "expected_away_goals": 1.03,
+    "likely_score": [
+      3,
+      1
+    ],
+    "likely_scores": [
+      [
+        3,
+        1,
+        0.0801
+      ],
+      [
+        3,
+        0,
+        0.0776
+      ],
+      [
+        2,
+        1,
+        0.0701
+      ]
+    ]
+  },
+  {
+    "matchday": 22,
+    "date": "2027-02-20",
+    "home_team": "Ein Frankfurt",
+    "away_team": "RB Leipzig",
+    "finished": false,
+    "p_home": 0.3597,
+    "p_draw": 0.2206,
+    "p_away": 0.4198,
+    "expected_home_goals": 1.85,
+    "expected_away_goals": 2.0,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0835
+      ],
+      [
+        1,
+        2,
+        0.0787
+      ],
+      [
+        2,
+        2,
+        0.0728
+      ]
+    ]
+  },
+  {
+    "matchday": 22,
+    "date": "2027-02-20",
+    "home_team": "Elversberg",
+    "away_team": "Union Berlin",
+    "finished": false,
+    "p_home": 0.6027,
+    "p_draw": 0.2059,
+    "p_away": 0.1915,
+    "expected_home_goals": 2.27,
+    "expected_away_goals": 1.23,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0958
+      ],
+      [
+        1,
+        1,
+        0.0897
+      ],
+      [
+        2,
+        0,
+        0.078
+      ]
+    ]
+  },
+  {
+    "matchday": 22,
+    "date": "2027-02-20",
+    "home_team": "Hamburg",
+    "away_team": "Hoffenheim",
+    "finished": false,
+    "p_home": 0.3307,
+    "p_draw": 0.254,
+    "p_away": 0.4153,
+    "expected_home_goals": 1.42,
+    "expected_away_goals": 1.61,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1171
+      ],
+      [
+        1,
+        2,
+        0.089
+      ],
+      [
+        2,
+        1,
+        0.0783
+      ]
+    ]
+  },
+  {
+    "matchday": 22,
+    "date": "2027-02-20",
+    "home_team": "Leverkusen",
+    "away_team": "Mainz",
+    "finished": false,
+    "p_home": 0.6671,
+    "p_draw": 0.1823,
+    "p_away": 0.1506,
+    "expected_home_goals": 2.53,
+    "expected_away_goals": 1.16,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0928
+      ],
+      [
+        2,
+        0,
+        0.0803
+      ],
+      [
+        3,
+        1,
+        0.0782
+      ]
+    ]
+  },
+  {
+    "matchday": 22,
+    "date": "2027-02-20",
+    "home_team": "M'gladbach",
+    "away_team": "FC Koln",
+    "finished": false,
+    "p_home": 0.405,
+    "p_draw": 0.254,
+    "p_away": 0.341,
+    "expected_home_goals": 1.6,
+    "expected_away_goals": 1.45,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1169
+      ],
+      [
+        2,
+        1,
+        0.0878
+      ],
+      [
+        1,
+        2,
+        0.0798
+      ]
+    ]
+  },
+  {
+    "matchday": 22,
+    "date": "2027-02-20",
+    "home_team": "Schalke 04",
+    "away_team": "Freiburg",
+    "finished": false,
+    "p_home": 0.2281,
+    "p_draw": 0.2728,
+    "p_away": 0.4992,
+    "expected_home_goals": 0.95,
+    "expected_away_goals": 1.53,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1294
+      ],
+      [
+        0,
+        1,
+        0.12
+      ],
+      [
+        0,
+        2,
+        0.0976
+      ]
+    ]
+  },
+  {
+    "matchday": 22,
+    "date": "2027-02-20",
+    "home_team": "Stuttgart",
+    "away_team": "Paderborn",
+    "finished": false,
+    "p_home": 0.6058,
+    "p_draw": 0.2146,
+    "p_away": 0.1796,
+    "expected_home_goals": 2.12,
+    "expected_away_goals": 1.08,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0989
+      ],
+      [
+        2,
+        1,
+        0.0989
+      ],
+      [
+        2,
+        0,
+        0.0911
+      ]
+    ]
+  },
+  {
+    "matchday": 22,
+    "date": "2027-02-20",
+    "home_team": "Werder Bremen",
+    "away_team": "Dortmund",
+    "finished": false,
+    "p_home": 0.244,
+    "p_draw": 0.2516,
+    "p_away": 0.5045,
+    "expected_home_goals": 1.14,
+    "expected_away_goals": 1.73,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.119
+      ],
+      [
+        1,
+        2,
+        0.0967
+      ],
+      [
+        0,
+        1,
+        0.0913
+      ]
+    ]
+  },
+  {
+    "matchday": 23,
+    "date": "2027-02-27",
+    "home_team": "Augsburg",
+    "away_team": "Elversberg",
+    "finished": false,
+    "p_home": 0.5129,
+    "p_draw": 0.209,
+    "p_away": 0.2781,
+    "expected_home_goals": 2.28,
+    "expected_away_goals": 1.67,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0835
+      ],
+      [
+        1,
+        1,
+        0.0776
+      ],
+      [
+        2,
+        2,
+        0.0698
+      ]
+    ]
+  },
+  {
+    "matchday": 23,
+    "date": "2027-02-27",
+    "home_team": "Dortmund",
+    "away_team": "Union Berlin",
+    "finished": false,
+    "p_home": 0.7477,
+    "p_draw": 0.1688,
+    "p_away": 0.0836,
+    "expected_home_goals": 2.39,
+    "expected_away_goals": 0.69,
+    "likely_score": [
+      2,
+      0
+    ],
+    "likely_scores": [
+      [
+        2,
+        0,
+        0.132
+      ],
+      [
+        1,
+        0,
+        0.1058
+      ],
+      [
+        3,
+        0,
+        0.105
+      ]
+    ]
+  },
+  {
+    "matchday": 23,
+    "date": "2027-02-27",
+    "home_team": "FC Koln",
+    "away_team": "Ein Frankfurt",
+    "finished": false,
+    "p_home": 0.4302,
+    "p_draw": 0.2437,
+    "p_away": 0.3261,
+    "expected_home_goals": 1.74,
+    "expected_away_goals": 1.5,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1086
+      ],
+      [
+        2,
+        1,
+        0.0891
+      ],
+      [
+        1,
+        2,
+        0.0765
+      ]
+    ]
+  },
+  {
+    "matchday": 23,
+    "date": "2027-02-27",
+    "home_team": "Freiburg",
+    "away_team": "Leverkusen",
+    "finished": false,
+    "p_home": 0.3664,
+    "p_draw": 0.2453,
+    "p_away": 0.3882,
+    "expected_home_goals": 1.6,
+    "expected_away_goals": 1.65,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1091
+      ],
+      [
+        1,
+        2,
+        0.0845
+      ],
+      [
+        2,
+        1,
+        0.0819
+      ]
+    ]
+  },
+  {
+    "matchday": 23,
+    "date": "2027-02-27",
+    "home_team": "Hoffenheim",
+    "away_team": "M'gladbach",
+    "finished": false,
+    "p_home": 0.5683,
+    "p_draw": 0.2128,
+    "p_away": 0.2189,
+    "expected_home_goals": 2.2,
+    "expected_away_goals": 1.32,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0944
+      ],
+      [
+        1,
+        1,
+        0.0911
+      ],
+      [
+        2,
+        0,
+        0.0713
+      ]
+    ]
+  },
+  {
+    "matchday": 23,
+    "date": "2027-02-27",
+    "home_team": "Mainz",
+    "away_team": "Schalke 04",
+    "finished": false,
+    "p_home": 0.5976,
+    "p_draw": 0.2361,
+    "p_away": 0.1664,
+    "expected_home_goals": 1.85,
+    "expected_away_goals": 0.88,
+    "likely_score": [
+      1,
+      0
+    ],
+    "likely_scores": [
+      [
+        1,
+        0,
+        0.1143
+      ],
+      [
+        1,
+        1,
+        0.1126
+      ],
+      [
+        2,
+        0,
+        0.1121
+      ]
+    ]
+  },
+  {
+    "matchday": 23,
+    "date": "2027-02-27",
+    "home_team": "Paderborn",
+    "away_team": "Werder Bremen",
+    "finished": false,
+    "p_home": 0.4158,
+    "p_draw": 0.2638,
+    "p_away": 0.3204,
+    "expected_home_goals": 1.53,
+    "expected_away_goals": 1.31,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1245
+      ],
+      [
+        2,
+        1,
+        0.0894
+      ],
+      [
+        1,
+        0,
+        0.0818
+      ]
+    ]
+  },
+  {
+    "matchday": 23,
+    "date": "2027-02-27",
+    "home_team": "RB Leipzig",
+    "away_team": "Bayern Munich",
+    "finished": false,
+    "p_home": 0.2747,
+    "p_draw": 0.2048,
+    "p_away": 0.5205,
+    "expected_home_goals": 1.71,
+    "expected_away_goals": 2.36,
+    "likely_score": [
+      1,
+      2
+    ],
+    "likely_scores": [
+      [
+        1,
+        2,
+        0.0815
+      ],
+      [
+        1,
+        1,
+        0.0735
+      ],
+      [
+        2,
+        2,
+        0.0695
+      ]
+    ]
+  },
+  {
+    "matchday": 23,
+    "date": "2027-02-27",
+    "home_team": "Stuttgart",
+    "away_team": "Hamburg",
+    "finished": false,
+    "p_home": 0.6634,
+    "p_draw": 0.1942,
+    "p_away": 0.1424,
+    "expected_home_goals": 2.31,
+    "expected_away_goals": 0.99,
+    "likely_score": [
+      2,
+      0
+    ],
+    "likely_scores": [
+      [
+        2,
+        0,
+        0.098
+      ],
+      [
+        2,
+        1,
+        0.0974
+      ],
+      [
+        1,
+        1,
+        0.0896
+      ]
+    ]
+  },
+  {
+    "matchday": 24,
+    "date": "2027-03-02",
+    "home_team": "Bayern Munich",
+    "away_team": "Freiburg",
+    "finished": false,
+    "p_home": 0.7419,
+    "p_draw": 0.1519,
+    "p_away": 0.1062,
+    "expected_home_goals": 2.84,
+    "expected_away_goals": 1.04,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0865
+      ],
+      [
+        2,
+        0,
+        0.0833
+      ],
+      [
+        3,
+        1,
+        0.082
+      ]
+    ]
+  },
+  {
+    "matchday": 24,
+    "date": "2027-03-02",
+    "home_team": "Ein Frankfurt",
+    "away_team": "Dortmund",
+    "finished": false,
+    "p_home": 0.2795,
+    "p_draw": 0.2444,
+    "p_away": 0.4761,
+    "expected_home_goals": 1.33,
+    "expected_away_goals": 1.79,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1118
+      ],
+      [
+        1,
+        2,
+        0.0941
+      ],
+      [
+        0,
+        1,
+        0.0725
+      ]
+    ]
+  },
+  {
+    "matchday": 24,
+    "date": "2027-03-02",
+    "home_team": "Elversberg",
+    "away_team": "RB Leipzig",
+    "finished": false,
+    "p_home": 0.3329,
+    "p_draw": 0.2082,
+    "p_away": 0.4589,
+    "expected_home_goals": 1.92,
+    "expected_away_goals": 2.26,
+    "likely_score": [
+      1,
+      2
+    ],
+    "likely_scores": [
+      [
+        1,
+        2,
+        0.075
+      ],
+      [
+        2,
+        2,
+        0.0721
+      ],
+      [
+        1,
+        1,
+        0.0707
+      ]
+    ]
+  },
+  {
+    "matchday": 24,
+    "date": "2027-03-02",
+    "home_team": "Hamburg",
+    "away_team": "Paderborn",
+    "finished": false,
+    "p_home": 0.3866,
+    "p_draw": 0.2789,
+    "p_away": 0.3346,
+    "expected_home_goals": 1.36,
+    "expected_away_goals": 1.25,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.133
+      ],
+      [
+        1,
+        0,
+        0.0926
+      ],
+      [
+        2,
+        1,
+        0.085
+      ]
+    ]
+  },
+  {
+    "matchday": 24,
+    "date": "2027-03-02",
+    "home_team": "Leverkusen",
+    "away_team": "Hoffenheim",
+    "finished": false,
+    "p_home": 0.6562,
+    "p_draw": 0.1825,
+    "p_away": 0.1613,
+    "expected_home_goals": 2.56,
+    "expected_away_goals": 1.24,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0909
+      ],
+      [
+        3,
+        1,
+        0.0777
+      ],
+      [
+        1,
+        1,
+        0.0753
+      ]
+    ]
+  },
+  {
+    "matchday": 24,
+    "date": "2027-03-02",
+    "home_team": "M'gladbach",
+    "away_team": "Stuttgart",
+    "finished": false,
+    "p_home": 0.3141,
+    "p_draw": 0.2339,
+    "p_away": 0.452,
+    "expected_home_goals": 1.55,
+    "expected_away_goals": 1.88,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1001
+      ],
+      [
+        1,
+        2,
+        0.0887
+      ],
+      [
+        2,
+        1,
+        0.073
+      ]
+    ]
+  },
+  {
+    "matchday": 24,
+    "date": "2027-03-02",
+    "home_team": "Schalke 04",
+    "away_team": "FC Koln",
+    "finished": false,
+    "p_home": 0.2968,
+    "p_draw": 0.2921,
+    "p_away": 0.4111,
+    "expected_home_goals": 1.07,
+    "expected_away_goals": 1.31,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.138
+      ],
+      [
+        0,
+        1,
+        0.1132
+      ],
+      [
+        0,
+        0,
+        0.101
+      ]
+    ]
+  },
+  {
+    "matchday": 24,
+    "date": "2027-03-02",
+    "home_team": "Union Berlin",
+    "away_team": "Augsburg",
+    "finished": false,
+    "p_home": 0.3218,
+    "p_draw": 0.2549,
+    "p_away": 0.4233,
+    "expected_home_goals": 1.39,
+    "expected_away_goals": 1.62,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1181
+      ],
+      [
+        1,
+        2,
+        0.09
+      ],
+      [
+        2,
+        1,
+        0.0771
+      ]
+    ]
+  },
+  {
+    "matchday": 24,
+    "date": "2027-03-02",
+    "home_team": "Werder Bremen",
+    "away_team": "Mainz",
+    "finished": false,
+    "p_home": 0.4472,
+    "p_draw": 0.2448,
+    "p_away": 0.308,
+    "expected_home_goals": 1.75,
+    "expected_away_goals": 1.43,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1105
+      ],
+      [
+        2,
+        1,
+        0.0912
+      ],
+      [
+        1,
+        2,
+        0.0742
+      ]
+    ]
+  },
+  {
+    "matchday": 25,
+    "date": "2027-03-06",
+    "home_team": "Dortmund",
+    "away_team": "Bayern Munich",
+    "finished": false,
+    "p_home": 0.3408,
+    "p_draw": 0.2456,
+    "p_away": 0.4136,
+    "expected_home_goals": 1.52,
+    "expected_away_goals": 1.69,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1098
+      ],
+      [
+        1,
+        2,
+        0.0876
+      ],
+      [
+        2,
+        1,
+        0.0787
+      ]
+    ]
+  },
+  {
+    "matchday": 25,
+    "date": "2027-03-06",
+    "home_team": "FC Koln",
+    "away_team": "Union Berlin",
+    "finished": false,
+    "p_home": 0.5548,
+    "p_draw": 0.2444,
+    "p_away": 0.2007,
+    "expected_home_goals": 1.8,
+    "expected_away_goals": 1.0,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1164
+      ],
+      [
+        1,
+        0,
+        0.103
+      ],
+      [
+        2,
+        0,
+        0.0988
+      ]
+    ]
+  },
+  {
+    "matchday": 25,
+    "date": "2027-03-06",
+    "home_team": "Freiburg",
+    "away_team": "Augsburg",
+    "finished": false,
+    "p_home": 0.5371,
+    "p_draw": 0.2277,
+    "p_away": 0.2352,
+    "expected_home_goals": 2.01,
+    "expected_away_goals": 1.28,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.102
+      ],
+      [
+        2,
+        1,
+        0.0963
+      ],
+      [
+        2,
+        0,
+        0.0753
+      ]
+    ]
+  },
+  {
+    "matchday": 25,
+    "date": "2027-03-06",
+    "home_team": "Hamburg",
+    "away_team": "Ein Frankfurt",
+    "finished": false,
+    "p_home": 0.3273,
+    "p_draw": 0.2496,
+    "p_away": 0.4231,
+    "expected_home_goals": 1.45,
+    "expected_away_goals": 1.67,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1137
+      ],
+      [
+        1,
+        2,
+        0.0893
+      ],
+      [
+        2,
+        1,
+        0.0775
+      ]
+    ]
+  },
+  {
+    "matchday": 25,
+    "date": "2027-03-06",
+    "home_team": "Hoffenheim",
+    "away_team": "Werder Bremen",
+    "finished": false,
+    "p_home": 0.5091,
+    "p_draw": 0.23,
+    "p_away": 0.2608,
+    "expected_home_goals": 1.98,
+    "expected_away_goals": 1.38,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1011
+      ],
+      [
+        2,
+        1,
+        0.0941
+      ],
+      [
+        2,
+        0,
+        0.0684
+      ]
+    ]
+  },
+  {
+    "matchday": 25,
+    "date": "2027-03-06",
+    "home_team": "Mainz",
+    "away_team": "Elversberg",
+    "finished": false,
+    "p_home": 0.4911,
+    "p_draw": 0.2168,
+    "p_away": 0.2921,
+    "expected_home_goals": 2.15,
+    "expected_away_goals": 1.64,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0855
+      ],
+      [
+        1,
+        1,
+        0.0844
+      ],
+      [
+        2,
+        2,
+        0.0703
+      ]
+    ]
+  },
+  {
+    "matchday": 25,
+    "date": "2027-03-06",
+    "home_team": "Paderborn",
+    "away_team": "M'gladbach",
+    "finished": false,
+    "p_home": 0.4693,
+    "p_draw": 0.2522,
+    "p_away": 0.2784,
+    "expected_home_goals": 1.7,
+    "expected_away_goals": 1.27,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1178
+      ],
+      [
+        2,
+        1,
+        0.0942
+      ],
+      [
+        1,
+        0,
+        0.0807
+      ]
+    ]
+  },
+  {
+    "matchday": 25,
+    "date": "2027-03-06",
+    "home_team": "RB Leipzig",
+    "away_team": "Schalke 04",
+    "finished": false,
+    "p_home": 0.7437,
+    "p_draw": 0.1644,
+    "p_away": 0.0919,
+    "expected_home_goals": 2.51,
+    "expected_away_goals": 0.79,
+    "likely_score": [
+      2,
+      0
+    ],
+    "likely_scores": [
+      [
+        2,
+        0,
+        0.116
+      ],
+      [
+        3,
+        0,
+        0.0972
+      ],
+      [
+        2,
+        1,
+        0.0918
+      ]
+    ]
+  },
+  {
+    "matchday": 25,
+    "date": "2027-03-06",
+    "home_team": "Stuttgart",
+    "away_team": "Leverkusen",
+    "finished": false,
+    "p_home": 0.3793,
+    "p_draw": 0.2318,
+    "p_away": 0.3888,
+    "expected_home_goals": 1.77,
+    "expected_away_goals": 1.79,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0956
+      ],
+      [
+        1,
+        2,
+        0.0807
+      ],
+      [
+        2,
+        1,
+        0.0796
+      ]
+    ]
+  },
+  {
+    "matchday": 26,
+    "date": "2027-03-13",
+    "home_team": "Augsburg",
+    "away_team": "RB Leipzig",
+    "finished": false,
+    "p_home": 0.3488,
+    "p_draw": 0.224,
+    "p_away": 0.4272,
+    "expected_home_goals": 1.77,
+    "expected_away_goals": 1.97,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0878
+      ],
+      [
+        1,
+        2,
+        0.0815
+      ],
+      [
+        2,
+        1,
+        0.0733
+      ]
+    ]
+  },
+  {
+    "matchday": 26,
+    "date": "2027-03-13",
+    "home_team": "Bayern Munich",
+    "away_team": "Mainz",
+    "finished": false,
+    "p_home": 0.8214,
+    "p_draw": 0.1114,
+    "p_away": 0.0672,
+    "expected_home_goals": 3.38,
+    "expected_away_goals": 0.97,
+    "likely_score": [
+      3,
+      0
+    ],
+    "likely_scores": [
+      [
+        3,
+        0,
+        0.0829
+      ],
+      [
+        3,
+        1,
+        0.0807
+      ],
+      [
+        2,
+        0,
+        0.0736
+      ]
+    ]
+  },
+  {
+    "matchday": 26,
+    "date": "2027-03-13",
+    "home_team": "Ein Frankfurt",
+    "away_team": "Paderborn",
+    "finished": false,
+    "p_home": 0.5448,
+    "p_draw": 0.2292,
+    "p_away": 0.2259,
+    "expected_home_goals": 1.99,
+    "expected_away_goals": 1.22,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1043
+      ],
+      [
+        2,
+        1,
+        0.0975
+      ],
+      [
+        2,
+        0,
+        0.0798
+      ]
+    ]
+  },
+  {
+    "matchday": 26,
+    "date": "2027-03-13",
+    "home_team": "Elversberg",
+    "away_team": "Dortmund",
+    "finished": false,
+    "p_home": 0.2567,
+    "p_draw": 0.2273,
+    "p_away": 0.516,
+    "expected_home_goals": 1.38,
+    "expected_away_goals": 2.01,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0991
+      ],
+      [
+        1,
+        2,
+        0.0939
+      ],
+      [
+        0,
+        2,
+        0.068
+      ]
+    ]
+  },
+  {
+    "matchday": 26,
+    "date": "2027-03-13",
+    "home_team": "Leverkusen",
+    "away_team": "FC Koln",
+    "finished": false,
+    "p_home": 0.6646,
+    "p_draw": 0.1898,
+    "p_away": 0.1457,
+    "expected_home_goals": 2.39,
+    "expected_away_goals": 1.05,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0962
+      ],
+      [
+        2,
+        0,
+        0.0913
+      ],
+      [
+        1,
+        1,
+        0.0855
+      ]
+    ]
+  },
+  {
+    "matchday": 26,
+    "date": "2027-03-13",
+    "home_team": "M'gladbach",
+    "away_team": "Hamburg",
+    "finished": false,
+    "p_home": 0.5022,
+    "p_draw": 0.2465,
+    "p_away": 0.2514,
+    "expected_home_goals": 1.78,
+    "expected_away_goals": 1.2,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1152
+      ],
+      [
+        2,
+        1,
+        0.0965
+      ],
+      [
+        1,
+        0,
+        0.0832
+      ]
+    ]
+  },
+  {
+    "matchday": 26,
+    "date": "2027-03-13",
+    "home_team": "Schalke 04",
+    "away_team": "Hoffenheim",
+    "finished": false,
+    "p_home": 0.2773,
+    "p_draw": 0.2687,
+    "p_away": 0.4541,
+    "expected_home_goals": 1.15,
+    "expected_away_goals": 1.53,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.128
+      ],
+      [
+        0,
+        1,
+        0.0973
+      ],
+      [
+        1,
+        2,
+        0.0924
+      ]
+    ]
+  },
+  {
+    "matchday": 26,
+    "date": "2027-03-13",
+    "home_team": "Union Berlin",
+    "away_team": "Freiburg",
+    "finished": false,
+    "p_home": 0.2619,
+    "p_draw": 0.2603,
+    "p_away": 0.4778,
+    "expected_home_goals": 1.15,
+    "expected_away_goals": 1.63,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1237
+      ],
+      [
+        1,
+        2,
+        0.0947
+      ],
+      [
+        0,
+        1,
+        0.0939
+      ]
+    ]
+  },
+  {
+    "matchday": 26,
+    "date": "2027-03-13",
+    "home_team": "Werder Bremen",
+    "away_team": "Stuttgart",
+    "finished": false,
+    "p_home": 0.3614,
+    "p_draw": 0.2426,
+    "p_away": 0.396,
+    "expected_home_goals": 1.61,
+    "expected_away_goals": 1.69,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1066
+      ],
+      [
+        1,
+        2,
+        0.0848
+      ],
+      [
+        2,
+        1,
+        0.0807
+      ]
+    ]
+  },
+  {
+    "matchday": 27,
+    "date": "2027-03-20",
+    "home_team": "Dortmund",
+    "away_team": "M'gladbach",
+    "finished": false,
+    "p_home": 0.7274,
+    "p_draw": 0.1701,
+    "p_away": 0.1024,
+    "expected_home_goals": 2.49,
+    "expected_away_goals": 0.85,
+    "likely_score": [
+      2,
+      0
+    ],
+    "likely_scores": [
+      [
+        2,
+        0,
+        0.1101
+      ],
+      [
+        2,
+        1,
+        0.0934
+      ],
+      [
+        3,
+        0,
+        0.0914
+      ]
+    ]
+  },
+  {
+    "matchday": 27,
+    "date": "2027-03-20",
+    "home_team": "FC Koln",
+    "away_team": "Bayern Munich",
+    "finished": false,
+    "p_home": 0.1552,
+    "p_draw": 0.187,
+    "p_away": 0.6578,
+    "expected_home_goals": 1.15,
+    "expected_away_goals": 2.47,
+    "likely_score": [
+      1,
+      2
+    ],
+    "likely_scores": [
+      [
+        1,
+        2,
+        0.094
+      ],
+      [
+        0,
+        2,
+        0.082
+      ],
+      [
+        1,
+        1,
+        0.081
+      ]
+    ]
+  },
+  {
+    "matchday": 27,
+    "date": "2027-03-20",
+    "home_team": "Freiburg",
+    "away_team": "Elversberg",
+    "finished": false,
+    "p_home": 0.5746,
+    "p_draw": 0.2065,
+    "p_away": 0.2189,
+    "expected_home_goals": 2.3,
+    "expected_away_goals": 1.39,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.092
+      ],
+      [
+        1,
+        1,
+        0.085
+      ],
+      [
+        3,
+        1,
+        0.0704
+      ]
+    ]
+  },
+  {
+    "matchday": 27,
+    "date": "2027-03-20",
+    "home_team": "Hamburg",
+    "away_team": "Werder Bremen",
+    "finished": false,
+    "p_home": 0.3598,
+    "p_draw": 0.2661,
+    "p_away": 0.3741,
+    "expected_home_goals": 1.4,
+    "expected_away_goals": 1.43,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1256
+      ],
+      [
+        1,
+        2,
+        0.0845
+      ],
+      [
+        2,
+        1,
+        0.0826
+      ]
+    ]
+  },
+  {
+    "matchday": 27,
+    "date": "2027-03-20",
+    "home_team": "Hoffenheim",
+    "away_team": "Ein Frankfurt",
+    "finished": false,
+    "p_home": 0.4763,
+    "p_draw": 0.2234,
+    "p_away": 0.3003,
+    "expected_home_goals": 2.05,
+    "expected_away_goals": 1.61,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0905
+      ],
+      [
+        2,
+        1,
+        0.0872
+      ],
+      [
+        2,
+        2,
+        0.07
+      ]
+    ]
+  },
+  {
+    "matchday": 27,
+    "date": "2027-03-20",
+    "home_team": "Mainz",
+    "away_team": "Augsburg",
+    "finished": false,
+    "p_home": 0.4577,
+    "p_draw": 0.2347,
+    "p_away": 0.3076,
+    "expected_home_goals": 1.88,
+    "expected_away_goals": 1.52,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1013
+      ],
+      [
+        2,
+        1,
+        0.0897
+      ],
+      [
+        1,
+        2,
+        0.0724
+      ]
+    ]
+  },
+  {
+    "matchday": 27,
+    "date": "2027-03-20",
+    "home_team": "Paderborn",
+    "away_team": "Leverkusen",
+    "finished": false,
+    "p_home": 0.2416,
+    "p_draw": 0.2368,
+    "p_away": 0.5215,
+    "expected_home_goals": 1.23,
+    "expected_away_goals": 1.89,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1088
+      ],
+      [
+        1,
+        2,
+        0.0969
+      ],
+      [
+        0,
+        2,
+        0.0785
+      ]
+    ]
+  },
+  {
+    "matchday": 27,
+    "date": "2027-03-20",
+    "home_team": "RB Leipzig",
+    "away_team": "Union Berlin",
+    "finished": false,
+    "p_home": 0.7341,
+    "p_draw": 0.1604,
+    "p_away": 0.1055,
+    "expected_home_goals": 2.67,
+    "expected_away_goals": 0.95,
+    "likely_score": [
+      2,
+      0
+    ],
+    "likely_scores": [
+      [
+        2,
+        0,
+        0.0951
+      ],
+      [
+        2,
+        1,
+        0.0906
+      ],
+      [
+        3,
+        0,
+        0.0848
+      ]
+    ]
+  },
+  {
+    "matchday": 27,
+    "date": "2027-03-20",
+    "home_team": "Stuttgart",
+    "away_team": "Schalke 04",
+    "finished": false,
+    "p_home": 0.6862,
+    "p_draw": 0.196,
+    "p_away": 0.1178,
+    "expected_home_goals": 2.2,
+    "expected_away_goals": 0.8,
+    "likely_score": [
+      2,
+      0
+    ],
+    "likely_scores": [
+      [
+        2,
+        0,
+        0.1201
+      ],
+      [
+        1,
+        0,
+        0.1039
+      ],
+      [
+        2,
+        1,
+        0.0965
+      ]
+    ]
+  },
+  {
+    "matchday": 28,
+    "date": "2027-04-03",
+    "home_team": "Augsburg",
+    "away_team": "Hoffenheim",
+    "finished": false,
+    "p_home": 0.4745,
+    "p_draw": 0.2273,
+    "p_away": 0.2982,
+    "expected_home_goals": 1.99,
+    "expected_away_goals": 1.56,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0948
+      ],
+      [
+        2,
+        1,
+        0.0888
+      ],
+      [
+        1,
+        2,
+        0.0694
+      ]
+    ]
+  },
+  {
+    "matchday": 28,
+    "date": "2027-04-03",
+    "home_team": "Bayern Munich",
+    "away_team": "Hamburg",
+    "finished": false,
+    "p_home": 0.8761,
+    "p_draw": 0.0854,
+    "p_away": 0.0384,
+    "expected_home_goals": 3.56,
+    "expected_away_goals": 0.74,
+    "likely_score": [
+      3,
+      0
+    ],
+    "likely_scores": [
+      [
+        3,
+        0,
+        0.1025
+      ],
+      [
+        4,
+        0,
+        0.0912
+      ],
+      [
+        2,
+        0,
+        0.0864
+      ]
+    ]
+  },
+  {
+    "matchday": 28,
+    "date": "2027-04-03",
+    "home_team": "Ein Frankfurt",
+    "away_team": "Stuttgart",
+    "finished": false,
+    "p_home": 0.4115,
+    "p_draw": 0.2288,
+    "p_away": 0.3597,
+    "expected_home_goals": 1.88,
+    "expected_away_goals": 1.75,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0926
+      ],
+      [
+        2,
+        1,
+        0.0819
+      ],
+      [
+        1,
+        2,
+        0.0764
+      ]
+    ]
+  },
+  {
+    "matchday": 28,
+    "date": "2027-04-03",
+    "home_team": "Elversberg",
+    "away_team": "FC Koln",
+    "finished": false,
+    "p_home": 0.4867,
+    "p_draw": 0.2267,
+    "p_away": 0.2866,
+    "expected_home_goals": 2.01,
+    "expected_away_goals": 1.52,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0952
+      ],
+      [
+        2,
+        1,
+        0.0901
+      ],
+      [
+        2,
+        2,
+        0.0683
+      ]
+    ]
+  },
+  {
+    "matchday": 28,
+    "date": "2027-04-03",
+    "home_team": "Leverkusen",
+    "away_team": "Dortmund",
+    "finished": false,
+    "p_home": 0.4267,
+    "p_draw": 0.253,
+    "p_away": 0.3202,
+    "expected_home_goals": 1.64,
+    "expected_away_goals": 1.4,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1167
+      ],
+      [
+        2,
+        1,
+        0.0902
+      ],
+      [
+        1,
+        2,
+        0.0768
+      ]
+    ]
+  },
+  {
+    "matchday": 28,
+    "date": "2027-04-03",
+    "home_team": "M'gladbach",
+    "away_team": "Werder Bremen",
+    "finished": false,
+    "p_home": 0.4146,
+    "p_draw": 0.2467,
+    "p_away": 0.3387,
+    "expected_home_goals": 1.69,
+    "expected_away_goals": 1.51,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1108
+      ],
+      [
+        2,
+        1,
+        0.0879
+      ],
+      [
+        1,
+        2,
+        0.0786
+      ]
+    ]
+  },
+  {
+    "matchday": 28,
+    "date": "2027-04-03",
+    "home_team": "RB Leipzig",
+    "away_team": "Freiburg",
+    "finished": false,
+    "p_home": 0.5377,
+    "p_draw": 0.2201,
+    "p_away": 0.2422,
+    "expected_home_goals": 2.11,
+    "expected_away_goals": 1.38,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0943
+      ],
+      [
+        2,
+        1,
+        0.0937
+      ],
+      [
+        2,
+        0,
+        0.0679
+      ]
+    ]
+  },
+  {
+    "matchday": 28,
+    "date": "2027-04-03",
+    "home_team": "Schalke 04",
+    "away_team": "Paderborn",
+    "finished": false,
+    "p_home": 0.3279,
+    "p_draw": 0.3013,
+    "p_away": 0.3708,
+    "expected_home_goals": 1.1,
+    "expected_away_goals": 1.18,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.141
+      ],
+      [
+        0,
+        1,
+        0.1126
+      ],
+      [
+        0,
+        0,
+        0.1104
+      ]
+    ]
+  },
+  {
+    "matchday": 28,
+    "date": "2027-04-03",
+    "home_team": "Union Berlin",
+    "away_team": "Mainz",
+    "finished": false,
+    "p_home": 0.3332,
+    "p_draw": 0.2618,
+    "p_away": 0.405,
+    "expected_home_goals": 1.36,
+    "expected_away_goals": 1.53,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1229
+      ],
+      [
+        1,
+        2,
+        0.0882
+      ],
+      [
+        2,
+        1,
+        0.0789
+      ]
+    ]
+  },
+  {
+    "matchday": 29,
+    "date": "2027-04-10",
+    "home_team": "Dortmund",
+    "away_team": "Schalke 04",
+    "finished": false,
+    "p_home": 0.7515,
+    "p_draw": 0.1746,
+    "p_away": 0.0738,
+    "expected_home_goals": 2.24,
+    "expected_away_goals": 0.57,
+    "likely_score": [
+      2,
+      0
+    ],
+    "likely_scores": [
+      [
+        2,
+        0,
+        0.1512
+      ],
+      [
+        1,
+        0,
+        0.1301
+      ],
+      [
+        3,
+        0,
+        0.113
+      ]
+    ]
+  },
+  {
+    "matchday": 29,
+    "date": "2027-04-10",
+    "home_team": "FC Koln",
+    "away_team": "Augsburg",
+    "finished": false,
+    "p_home": 0.4363,
+    "p_draw": 0.2472,
+    "p_away": 0.3165,
+    "expected_home_goals": 1.71,
+    "expected_away_goals": 1.44,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1121
+      ],
+      [
+        2,
+        1,
+        0.0904
+      ],
+      [
+        1,
+        2,
+        0.0757
+      ]
+    ]
+  },
+  {
+    "matchday": 29,
+    "date": "2027-04-10",
+    "home_team": "Hamburg",
+    "away_team": "Union Berlin",
+    "finished": false,
+    "p_home": 0.4521,
+    "p_draw": 0.2733,
+    "p_away": 0.2747,
+    "expected_home_goals": 1.49,
+    "expected_away_goals": 1.11,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1303
+      ],
+      [
+        1,
+        0,
+        0.1026
+      ],
+      [
+        2,
+        1,
+        0.0916
+      ]
+    ]
+  },
+  {
+    "matchday": 29,
+    "date": "2027-04-10",
+    "home_team": "Hoffenheim",
+    "away_team": "Freiburg",
+    "finished": false,
+    "p_home": 0.4024,
+    "p_draw": 0.2461,
+    "p_away": 0.3515,
+    "expected_home_goals": 1.67,
+    "expected_away_goals": 1.55,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.11
+      ],
+      [
+        2,
+        1,
+        0.0864
+      ],
+      [
+        1,
+        2,
+        0.0802
+      ]
+    ]
+  },
+  {
+    "matchday": 29,
+    "date": "2027-04-10",
+    "home_team": "M'gladbach",
+    "away_team": "Leverkusen",
+    "finished": false,
+    "p_home": 0.2307,
+    "p_draw": 0.2155,
+    "p_away": 0.5538,
+    "expected_home_goals": 1.36,
+    "expected_away_goals": 2.17,
+    "likely_score": [
+      1,
+      2
+    ],
+    "likely_scores": [
+      [
+        1,
+        2,
+        0.0937
+      ],
+      [
+        1,
+        1,
+        0.0916
+      ],
+      [
+        0,
+        2,
+        0.0687
+      ]
+    ]
+  },
+  {
+    "matchday": 29,
+    "date": "2027-04-10",
+    "home_team": "Mainz",
+    "away_team": "RB Leipzig",
+    "finished": false,
+    "p_home": 0.3319,
+    "p_draw": 0.2281,
+    "p_away": 0.4399,
+    "expected_home_goals": 1.67,
+    "expected_away_goals": 1.94,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0931
+      ],
+      [
+        1,
+        2,
+        0.085
+      ],
+      [
+        2,
+        1,
+        0.0732
+      ]
+    ]
+  },
+  {
+    "matchday": 29,
+    "date": "2027-04-10",
+    "home_team": "Paderborn",
+    "away_team": "Bayern Munich",
+    "finished": false,
+    "p_home": 0.1309,
+    "p_draw": 0.1772,
+    "p_away": 0.6918,
+    "expected_home_goals": 1.04,
+    "expected_away_goals": 2.53,
+    "likely_score": [
+      1,
+      2
+    ],
+    "likely_scores": [
+      [
+        1,
+        2,
+        0.0937
+      ],
+      [
+        0,
+        2,
+        0.0901
+      ],
+      [
+        1,
+        3,
+        0.079
+      ]
+    ]
+  },
+  {
+    "matchday": 29,
+    "date": "2027-04-10",
+    "home_team": "Stuttgart",
+    "away_team": "Elversberg",
+    "finished": false,
+    "p_home": 0.5973,
+    "p_draw": 0.1909,
+    "p_away": 0.2117,
+    "expected_home_goals": 2.55,
+    "expected_away_goals": 1.51,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0847
+      ],
+      [
+        3,
+        1,
+        0.072
+      ],
+      [
+        1,
+        1,
+        0.0706
+      ]
+    ]
+  },
+  {
+    "matchday": 29,
+    "date": "2027-04-10",
+    "home_team": "Werder Bremen",
+    "away_team": "Ein Frankfurt",
+    "finished": false,
+    "p_home": 0.4295,
+    "p_draw": 0.2372,
+    "p_away": 0.3332,
+    "expected_home_goals": 1.81,
+    "expected_away_goals": 1.58,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1023
+      ],
+      [
+        2,
+        1,
+        0.0872
+      ],
+      [
+        1,
+        2,
+        0.0761
+      ]
+    ]
+  },
+  {
+    "matchday": 30,
+    "date": "2027-04-17",
+    "home_team": "Augsburg",
+    "away_team": "Dortmund",
+    "finished": false,
+    "p_home": 0.2713,
+    "p_draw": 0.2474,
+    "p_away": 0.4813,
+    "expected_home_goals": 1.28,
+    "expected_away_goals": 1.76,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1146
+      ],
+      [
+        1,
+        2,
+        0.0949
+      ],
+      [
+        0,
+        1,
+        0.0778
+      ]
+    ]
+  },
+  {
+    "matchday": 30,
+    "date": "2027-04-17",
+    "home_team": "Bayern Munich",
+    "away_team": "Hoffenheim",
+    "finished": false,
+    "p_home": 0.8152,
+    "p_draw": 0.1126,
+    "p_away": 0.0723,
+    "expected_home_goals": 3.42,
+    "expected_away_goals": 1.04,
+    "likely_score": [
+      3,
+      1
+    ],
+    "likely_scores": [
+      [
+        3,
+        1,
+        0.0802
+      ],
+      [
+        3,
+        0,
+        0.0769
+      ],
+      [
+        2,
+        1,
+        0.0703
+      ]
+    ]
+  },
+  {
+    "matchday": 30,
+    "date": "2027-04-17",
+    "home_team": "Ein Frankfurt",
+    "away_team": "M'gladbach",
+    "finished": false,
+    "p_home": 0.5782,
+    "p_draw": 0.2075,
+    "p_away": 0.2143,
+    "expected_home_goals": 2.28,
+    "expected_away_goals": 1.35,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0931
+      ],
+      [
+        1,
+        1,
+        0.0868
+      ],
+      [
+        3,
+        1,
+        0.0707
+      ]
+    ]
+  },
+  {
+    "matchday": 30,
+    "date": "2027-04-17",
+    "home_team": "Elversberg",
+    "away_team": "Paderborn",
+    "finished": false,
+    "p_home": 0.5276,
+    "p_draw": 0.2239,
+    "p_away": 0.2486,
+    "expected_home_goals": 2.06,
+    "expected_away_goals": 1.38,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0969
+      ],
+      [
+        2,
+        1,
+        0.094
+      ],
+      [
+        2,
+        0,
+        0.0683
+      ]
+    ]
+  },
+  {
+    "matchday": 30,
+    "date": "2027-04-17",
+    "home_team": "Freiburg",
+    "away_team": "Mainz",
+    "finished": false,
+    "p_home": 0.5465,
+    "p_draw": 0.2299,
+    "p_away": 0.2236,
+    "expected_home_goals": 1.98,
+    "expected_away_goals": 1.21,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1051
+      ],
+      [
+        2,
+        1,
+        0.0977
+      ],
+      [
+        2,
+        0,
+        0.0811
+      ]
+    ]
+  },
+  {
+    "matchday": 30,
+    "date": "2027-04-17",
+    "home_team": "Leverkusen",
+    "away_team": "Werder Bremen",
+    "finished": false,
+    "p_home": 0.6791,
+    "p_draw": 0.1802,
+    "p_away": 0.1407,
+    "expected_home_goals": 2.52,
+    "expected_away_goals": 1.1,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0935
+      ],
+      [
+        2,
+        0,
+        0.0854
+      ],
+      [
+        1,
+        1,
+        0.0788
+      ]
+    ]
+  },
+  {
+    "matchday": 30,
+    "date": "2027-04-17",
+    "home_team": "RB Leipzig",
+    "away_team": "FC Koln",
+    "finished": false,
+    "p_home": 0.6335,
+    "p_draw": 0.196,
+    "p_away": 0.1705,
+    "expected_home_goals": 2.37,
+    "expected_away_goals": 1.18,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0952
+      ],
+      [
+        1,
+        1,
+        0.0854
+      ],
+      [
+        2,
+        0,
+        0.0809
+      ]
+    ]
+  },
+  {
+    "matchday": 30,
+    "date": "2027-04-17",
+    "home_team": "Schalke 04",
+    "away_team": "Hamburg",
+    "finished": false,
+    "p_home": 0.3765,
+    "p_draw": 0.3013,
+    "p_away": 0.3222,
+    "expected_home_goals": 1.19,
+    "expected_away_goals": 1.08,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1409
+      ],
+      [
+        1,
+        0,
+        0.114
+      ],
+      [
+        0,
+        0,
+        0.1107
+      ]
+    ]
+  },
+  {
+    "matchday": 30,
+    "date": "2027-04-17",
+    "home_team": "Union Berlin",
+    "away_team": "Stuttgart",
+    "finished": false,
+    "p_home": 0.2585,
+    "p_draw": 0.2439,
+    "p_away": 0.4976,
+    "expected_home_goals": 1.25,
+    "expected_away_goals": 1.81,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1128
+      ],
+      [
+        1,
+        2,
+        0.0959
+      ],
+      [
+        0,
+        1,
+        0.0781
+      ]
+    ]
+  },
+  {
+    "matchday": 31,
+    "date": "2027-04-24",
+    "home_team": "Dortmund",
+    "away_team": "RB Leipzig",
+    "finished": false,
+    "p_home": 0.5446,
+    "p_draw": 0.2264,
+    "p_away": 0.229,
+    "expected_home_goals": 2.02,
+    "expected_away_goals": 1.26,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1017
+      ],
+      [
+        2,
+        1,
+        0.0967
+      ],
+      [
+        2,
+        0,
+        0.0768
+      ]
+    ]
+  },
+  {
+    "matchday": 31,
+    "date": "2027-04-24",
+    "home_team": "Ein Frankfurt",
+    "away_team": "Leverkusen",
+    "finished": false,
+    "p_home": 0.3149,
+    "p_draw": 0.2242,
+    "p_away": 0.4609,
+    "expected_home_goals": 1.65,
+    "expected_away_goals": 2.02,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0901
+      ],
+      [
+        1,
+        2,
+        0.0856
+      ],
+      [
+        2,
+        2,
+        0.0708
+      ]
+    ]
+  },
+  {
+    "matchday": 31,
+    "date": "2027-04-24",
+    "home_team": "FC Koln",
+    "away_team": "Mainz",
+    "finished": false,
+    "p_home": 0.4471,
+    "p_draw": 0.2513,
+    "p_away": 0.3016,
+    "expected_home_goals": 1.69,
+    "expected_away_goals": 1.35,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1161
+      ],
+      [
+        2,
+        1,
+        0.0921
+      ],
+      [
+        1,
+        0,
+        0.0739
+      ]
+    ]
+  },
+  {
+    "matchday": 31,
+    "date": "2027-04-24",
+    "home_team": "Hamburg",
+    "away_team": "Elversberg",
+    "finished": false,
+    "p_home": 0.3584,
+    "p_draw": 0.2397,
+    "p_away": 0.4019,
+    "expected_home_goals": 1.63,
+    "expected_away_goals": 1.73,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1039
+      ],
+      [
+        1,
+        2,
+        0.0848
+      ],
+      [
+        2,
+        1,
+        0.0797
+      ]
+    ]
+  },
+  {
+    "matchday": 31,
+    "date": "2027-04-24",
+    "home_team": "Hoffenheim",
+    "away_team": "Union Berlin",
+    "finished": false,
+    "p_home": 0.6066,
+    "p_draw": 0.2154,
+    "p_away": 0.178,
+    "expected_home_goals": 2.11,
+    "expected_away_goals": 1.07,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0997
+      ],
+      [
+        2,
+        1,
+        0.099
+      ],
+      [
+        2,
+        0,
+        0.0925
+      ]
+    ]
+  },
+  {
+    "matchday": 31,
+    "date": "2027-04-24",
+    "home_team": "M'gladbach",
+    "away_team": "Schalke 04",
+    "finished": false,
+    "p_home": 0.5352,
+    "p_draw": 0.2553,
+    "p_away": 0.2095,
+    "expected_home_goals": 1.69,
+    "expected_away_goals": 0.97,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1218
+      ],
+      [
+        1,
+        0,
+        0.1105
+      ],
+      [
+        2,
+        0,
+        0.0996
+      ]
+    ]
+  },
+  {
+    "matchday": 31,
+    "date": "2027-04-24",
+    "home_team": "Paderborn",
+    "away_team": "Augsburg",
+    "finished": false,
+    "p_home": 0.3905,
+    "p_draw": 0.2555,
+    "p_away": 0.354,
+    "expected_home_goals": 1.55,
+    "expected_away_goals": 1.47,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1179
+      ],
+      [
+        2,
+        1,
+        0.0863
+      ],
+      [
+        1,
+        2,
+        0.0816
+      ]
+    ]
+  },
+  {
+    "matchday": 31,
+    "date": "2027-04-24",
+    "home_team": "Stuttgart",
+    "away_team": "Freiburg",
+    "finished": false,
+    "p_home": 0.4743,
+    "p_draw": 0.2391,
+    "p_away": 0.2867,
+    "expected_home_goals": 1.85,
+    "expected_away_goals": 1.4,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1068
+      ],
+      [
+        2,
+        1,
+        0.0928
+      ],
+      [
+        1,
+        2,
+        0.0704
+      ]
+    ]
+  },
+  {
+    "matchday": 31,
+    "date": "2027-04-24",
+    "home_team": "Werder Bremen",
+    "away_team": "Bayern Munich",
+    "finished": false,
+    "p_home": 0.15,
+    "p_draw": 0.1778,
+    "p_away": 0.6722,
+    "expected_home_goals": 1.19,
+    "expected_away_goals": 2.6,
+    "likely_score": [
+      1,
+      2
+    ],
+    "likely_scores": [
+      [
+        1,
+        2,
+        0.0907
+      ],
+      [
+        1,
+        3,
+        0.0788
+      ],
+      [
+        0,
+        2,
+        0.076
+      ]
+    ]
+  },
+  {
+    "matchday": 32,
+    "date": "2027-05-08",
+    "home_team": "Augsburg",
+    "away_team": "Stuttgart",
+    "finished": false,
+    "p_home": 0.3996,
+    "p_draw": 0.2332,
+    "p_away": 0.3672,
+    "expected_home_goals": 1.8,
+    "expected_away_goals": 1.72,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0972
+      ],
+      [
+        2,
+        1,
+        0.0824
+      ],
+      [
+        1,
+        2,
+        0.0788
+      ]
+    ]
+  },
+  {
+    "matchday": 32,
+    "date": "2027-05-08",
+    "home_team": "Bayern Munich",
+    "away_team": "M'gladbach",
+    "finished": false,
+    "p_home": 0.8702,
+    "p_draw": 0.0851,
+    "p_away": 0.0447,
+    "expected_home_goals": 3.75,
+    "expected_away_goals": 0.89,
+    "likely_score": [
+      3,
+      0
+    ],
+    "likely_scores": [
+      [
+        3,
+        0,
+        0.0851
+      ],
+      [
+        4,
+        0,
+        0.0799
+      ],
+      [
+        3,
+        1,
+        0.0756
+      ]
+    ]
+  },
+  {
+    "matchday": 32,
+    "date": "2027-05-08",
+    "home_team": "Elversberg",
+    "away_team": "Hoffenheim",
+    "finished": false,
+    "p_home": 0.4652,
+    "p_draw": 0.2149,
+    "p_away": 0.3199,
+    "expected_home_goals": 2.16,
+    "expected_away_goals": 1.78,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0807
+      ],
+      [
+        1,
+        1,
+        0.0795
+      ],
+      [
+        2,
+        2,
+        0.0719
+      ]
+    ]
+  },
+  {
+    "matchday": 32,
+    "date": "2027-05-08",
+    "home_team": "Freiburg",
+    "away_team": "FC Koln",
+    "finished": false,
+    "p_home": 0.5468,
+    "p_draw": 0.2387,
+    "p_away": 0.2145,
+    "expected_home_goals": 1.87,
+    "expected_away_goals": 1.1,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1123
+      ],
+      [
+        2,
+        1,
+        0.0987
+      ],
+      [
+        2,
+        0,
+        0.0898
+      ]
+    ]
+  },
+  {
+    "matchday": 32,
+    "date": "2027-05-08",
+    "home_team": "Leverkusen",
+    "away_team": "Hamburg",
+    "finished": false,
+    "p_home": 0.7493,
+    "p_draw": 0.1564,
+    "p_away": 0.0943,
+    "expected_home_goals": 2.67,
+    "expected_away_goals": 0.87,
+    "likely_score": [
+      2,
+      0
+    ],
+    "likely_scores": [
+      [
+        2,
+        0,
+        0.1031
+      ],
+      [
+        3,
+        0,
+        0.0916
+      ],
+      [
+        2,
+        1,
+        0.0901
+      ]
+    ]
+  },
+  {
+    "matchday": 32,
+    "date": "2027-05-08",
+    "home_team": "Mainz",
+    "away_team": "Dortmund",
+    "finished": false,
+    "p_home": 0.2583,
+    "p_draw": 0.2507,
+    "p_away": 0.491,
+    "expected_home_goals": 1.2,
+    "expected_away_goals": 1.73,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1177
+      ],
+      [
+        1,
+        2,
+        0.0959
+      ],
+      [
+        0,
+        1,
+        0.0852
+      ]
+    ]
+  },
+  {
+    "matchday": 32,
+    "date": "2027-05-08",
+    "home_team": "RB Leipzig",
+    "away_team": "Paderborn",
+    "finished": false,
+    "p_home": 0.6686,
+    "p_draw": 0.1869,
+    "p_away": 0.1445,
+    "expected_home_goals": 2.43,
+    "expected_away_goals": 1.07,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0954
+      ],
+      [
+        2,
+        0,
+        0.0893
+      ],
+      [
+        1,
+        1,
+        0.0834
+      ]
+    ]
+  },
+  {
+    "matchday": 32,
+    "date": "2027-05-08",
+    "home_team": "Schalke 04",
+    "away_team": "Ein Frankfurt",
+    "finished": false,
+    "p_home": 0.2739,
+    "p_draw": 0.2636,
+    "p_away": 0.4625,
+    "expected_home_goals": 1.17,
+    "expected_away_goals": 1.59,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1253
+      ],
+      [
+        1,
+        2,
+        0.0935
+      ],
+      [
+        0,
+        1,
+        0.0933
+      ]
+    ]
+  },
+  {
+    "matchday": 32,
+    "date": "2027-05-08",
+    "home_team": "Union Berlin",
+    "away_team": "Werder Bremen",
+    "finished": false,
+    "p_home": 0.3475,
+    "p_draw": 0.267,
+    "p_away": 0.3855,
+    "expected_home_goals": 1.36,
+    "expected_away_goals": 1.45,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1263
+      ],
+      [
+        1,
+        2,
+        0.0859
+      ],
+      [
+        2,
+        1,
+        0.0809
+      ]
+    ]
+  },
+  {
+    "matchday": 33,
+    "date": "2027-05-15",
+    "home_team": "Dortmund",
+    "away_team": "FC Koln",
+    "finished": false,
+    "p_home": 0.6604,
+    "p_draw": 0.2065,
+    "p_away": 0.133,
+    "expected_home_goals": 2.12,
+    "expected_away_goals": 0.85,
+    "likely_score": [
+      2,
+      0
+    ],
+    "likely_scores": [
+      [
+        2,
+        0,
+        0.1157
+      ],
+      [
+        1,
+        0,
+        0.1035
+      ],
+      [
+        1,
+        1,
+        0.0984
+      ]
+    ]
+  },
+  {
+    "matchday": 33,
+    "date": "2027-05-15",
+    "home_team": "Ein Frankfurt",
+    "away_team": "Elversberg",
+    "finished": false,
+    "p_home": 0.5271,
+    "p_draw": 0.2033,
+    "p_away": 0.2696,
+    "expected_home_goals": 2.38,
+    "expected_away_goals": 1.7,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0814
+      ],
+      [
+        1,
+        1,
+        0.0726
+      ],
+      [
+        2,
+        2,
+        0.0692
+      ]
+    ]
+  },
+  {
+    "matchday": 33,
+    "date": "2027-05-15",
+    "home_team": "Hamburg",
+    "away_team": "Freiburg",
+    "finished": false,
+    "p_home": 0.2724,
+    "p_draw": 0.2613,
+    "p_away": 0.4663,
+    "expected_home_goals": 1.18,
+    "expected_away_goals": 1.61,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.124
+      ],
+      [
+        1,
+        2,
+        0.0939
+      ],
+      [
+        0,
+        1,
+        0.0916
+      ]
+    ]
+  },
+  {
+    "matchday": 33,
+    "date": "2027-05-15",
+    "home_team": "Hoffenheim",
+    "away_team": "Mainz",
+    "finished": false,
+    "p_home": 0.4939,
+    "p_draw": 0.2292,
+    "p_away": 0.2768,
+    "expected_home_goals": 1.98,
+    "expected_away_goals": 1.45,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0987
+      ],
+      [
+        2,
+        1,
+        0.092
+      ],
+      [
+        1,
+        2,
+        0.0674
+      ]
+    ]
+  },
+  {
+    "matchday": 33,
+    "date": "2027-05-15",
+    "home_team": "Leverkusen",
+    "away_team": "Bayern Munich",
+    "finished": false,
+    "p_home": 0.315,
+    "p_draw": 0.2184,
+    "p_away": 0.4666,
+    "expected_home_goals": 1.72,
+    "expected_away_goals": 2.11,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0838
+      ],
+      [
+        1,
+        2,
+        0.0831
+      ],
+      [
+        2,
+        2,
+        0.0715
+      ]
+    ]
+  },
+  {
+    "matchday": 33,
+    "date": "2027-05-15",
+    "home_team": "M'gladbach",
+    "away_team": "Augsburg",
+    "finished": false,
+    "p_home": 0.3868,
+    "p_draw": 0.2383,
+    "p_away": 0.3749,
+    "expected_home_goals": 1.72,
+    "expected_away_goals": 1.69,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1023
+      ],
+      [
+        2,
+        1,
+        0.0826
+      ],
+      [
+        1,
+        2,
+        0.0812
+      ]
+    ]
+  },
+  {
+    "matchday": 33,
+    "date": "2027-05-15",
+    "home_team": "Paderborn",
+    "away_team": "Union Berlin",
+    "finished": false,
+    "p_home": 0.5083,
+    "p_draw": 0.2616,
+    "p_away": 0.2301,
+    "expected_home_goals": 1.63,
+    "expected_away_goals": 1.02,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1248
+      ],
+      [
+        1,
+        0,
+        0.1075
+      ],
+      [
+        2,
+        1,
+        0.0957
+      ]
+    ]
+  },
+  {
+    "matchday": 33,
+    "date": "2027-05-15",
+    "home_team": "Stuttgart",
+    "away_team": "RB Leipzig",
+    "finished": false,
+    "p_home": 0.4281,
+    "p_draw": 0.2235,
+    "p_away": 0.3484,
+    "expected_home_goals": 1.98,
+    "expected_away_goals": 1.78,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0872
+      ],
+      [
+        2,
+        1,
+        0.0813
+      ],
+      [
+        1,
+        2,
+        0.073
+      ]
+    ]
+  },
+  {
+    "matchday": 33,
+    "date": "2027-05-15",
+    "home_team": "Werder Bremen",
+    "away_team": "Schalke 04",
+    "finished": false,
+    "p_home": 0.5757,
+    "p_draw": 0.2469,
+    "p_away": 0.1774,
+    "expected_home_goals": 1.76,
+    "expected_away_goals": 0.87,
+    "likely_score": [
+      1,
+      0
+    ],
+    "likely_scores": [
+      [
+        1,
+        0,
+        0.1196
+      ],
+      [
+        1,
+        1,
+        0.1175
+      ],
+      [
+        2,
+        0,
+        0.1111
+      ]
+    ]
+  },
+  {
+    "matchday": 34,
+    "date": "2027-05-22",
+    "home_team": "Augsburg",
+    "away_team": "Hamburg",
+    "finished": false,
+    "p_home": 0.5908,
+    "p_draw": 0.22,
+    "p_away": 0.1892,
+    "expected_home_goals": 2.07,
+    "expected_away_goals": 1.1,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1016
+      ],
+      [
+        2,
+        1,
+        0.099
+      ],
+      [
+        2,
+        0,
+        0.0899
+      ]
+    ]
+  },
+  {
+    "matchday": 34,
+    "date": "2027-05-22",
+    "home_team": "Bayern Munich",
+    "away_team": "Ein Frankfurt",
+    "finished": false,
+    "p_home": 0.8162,
+    "p_draw": 0.1108,
+    "p_away": 0.073,
+    "expected_home_goals": 3.49,
+    "expected_away_goals": 1.08,
+    "likely_score": [
+      3,
+      1
+    ],
+    "likely_scores": [
+      [
+        3,
+        1,
+        0.0794
+      ],
+      [
+        3,
+        0,
+        0.0736
+      ],
+      [
+        4,
+        1,
+        0.0692
+      ]
+    ]
+  },
+  {
+    "matchday": 34,
+    "date": "2027-05-22",
+    "home_team": "Elversberg",
+    "away_team": "Werder Bremen",
+    "finished": false,
+    "p_home": 0.4984,
+    "p_draw": 0.2191,
+    "p_away": 0.2825,
+    "expected_home_goals": 2.12,
+    "expected_away_goals": 1.58,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.0879
+      ],
+      [
+        2,
+        1,
+        0.0878
+      ],
+      [
+        2,
+        2,
+        0.0693
+      ]
+    ]
+  },
+  {
+    "matchday": 34,
+    "date": "2027-05-22",
+    "home_team": "FC Koln",
+    "away_team": "Paderborn",
+    "finished": false,
+    "p_home": 0.4866,
+    "p_draw": 0.2603,
+    "p_away": 0.2531,
+    "expected_home_goals": 1.63,
+    "expected_away_goals": 1.12,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1238
+      ],
+      [
+        1,
+        0,
+        0.097
+      ],
+      [
+        2,
+        1,
+        0.0952
+      ]
+    ]
+  },
+  {
+    "matchday": 34,
+    "date": "2027-05-22",
+    "home_team": "Freiburg",
+    "away_team": "Dortmund",
+    "finished": false,
+    "p_home": 0.325,
+    "p_draw": 0.2699,
+    "p_away": 0.4051,
+    "expected_home_goals": 1.28,
+    "expected_away_goals": 1.46,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1282
+      ],
+      [
+        1,
+        2,
+        0.088
+      ],
+      [
+        0,
+        1,
+        0.0865
+      ]
+    ]
+  },
+  {
+    "matchday": 34,
+    "date": "2027-05-22",
+    "home_team": "Mainz",
+    "away_team": "Stuttgart",
+    "finished": false,
+    "p_home": 0.3812,
+    "p_draw": 0.2388,
+    "p_away": 0.38,
+    "expected_home_goals": 1.7,
+    "expected_away_goals": 1.7,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1028
+      ],
+      [
+        2,
+        1,
+        0.0821
+      ],
+      [
+        1,
+        2,
+        0.082
+      ]
+    ]
+  },
+  {
+    "matchday": 34,
+    "date": "2027-05-22",
+    "home_team": "RB Leipzig",
+    "away_team": "Hoffenheim",
+    "finished": false,
+    "p_home": 0.6219,
+    "p_draw": 0.1886,
+    "p_away": 0.1895,
+    "expected_home_goals": 2.54,
+    "expected_away_goals": 1.38,
+    "likely_score": [
+      2,
+      1
+    ],
+    "likely_scores": [
+      [
+        2,
+        1,
+        0.0882
+      ],
+      [
+        3,
+        1,
+        0.0748
+      ],
+      [
+        1,
+        1,
+        0.0737
+      ]
+    ]
+  },
+  {
+    "matchday": 34,
+    "date": "2027-05-22",
+    "home_team": "Schalke 04",
+    "away_team": "Leverkusen",
+    "finished": false,
+    "p_home": 0.163,
+    "p_draw": 0.226,
+    "p_away": 0.611,
+    "expected_home_goals": 0.91,
+    "expected_away_goals": 1.96,
+    "likely_score": [
+      0,
+      2
+    ],
+    "likely_scores": [
+      [
+        0,
+        2,
+        0.1084
+      ],
+      [
+        1,
+        1,
+        0.1076
+      ],
+      [
+        0,
+        1,
+        0.1044
+      ]
+    ]
+  },
+  {
+    "matchday": 34,
+    "date": "2027-05-22",
+    "home_team": "Union Berlin",
+    "away_team": "M'gladbach",
+    "finished": false,
+    "p_home": 0.3973,
+    "p_draw": 0.2612,
+    "p_away": 0.3415,
+    "expected_home_goals": 1.52,
+    "expected_away_goals": 1.39,
+    "likely_score": [
+      1,
+      1
+    ],
+    "likely_scores": [
+      [
+        1,
+        1,
+        0.1223
+      ],
+      [
+        2,
+        1,
+        0.0873
+      ],
+      [
+        1,
+        2,
+        0.0801
+      ]
+    ]
+  }
+]
